@@ -13,10 +13,14 @@ title: "Anya Mikesell ePortfolio"
 ## Link to GitHub Repository
 View my GitHub Pages repository here: [GitHub-AnyaMikesell](https://github.com/AnyaMikesell/AnyaMikesell.github.io)
 
+## Professional Self-Assessment
+Work in progress...
+
+## Informal Code Review
+View my informal code review on YouTube: [AnyaMikesell-CodeReview](https://youtu.be/kLPGGzPfleg)
+
 ## Anticipated Sections
 
-* Professional Self-Assessment
-* Informal Code Review
 * Artifacts and Enhancement Categories
     * Software Design and Engineering
         * Original Artifact
