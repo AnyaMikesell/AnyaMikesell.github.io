@@ -1,8 +1,5 @@
-<!-- Embedded YouTube link for Code Review -->
-
 ---
 title: "Code Review"
-type: pages
 layout: single
 permalink: /code-review/
 ---
