@@ -1,5 +1,3 @@
-<!-- Software Design and Engineering Enhancement -->
-
 ---
 title: "Software Design and Engineering"
 layout: single
