@@ -4,3 +4,12 @@ layout: single
 permalink: /software-design/
 toc: true
 ---
+
+
+# Original Artifact
+
+
+# Enhanced Artifact
+
+
+# Narrative
