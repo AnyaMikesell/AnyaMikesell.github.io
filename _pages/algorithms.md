@@ -4,11 +4,11 @@ layout: single
 permalink: /algorithms/
 ---
 
-# Original Artifact
+## Original Artifact
 work in progress...
 
-# Enhanced Artifact
+## Enhanced Artifact
 work in progress...
 
-# Narrative
+## Narrative
 work in progress...
