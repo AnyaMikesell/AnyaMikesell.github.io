@@ -5,10 +5,10 @@ permalink: /databases/
 toc: true
 ---
 
-# Original Artifact
+## Original Artifact
 
 
-# Enhanced Artifact
+## Enhanced Artifact
 
 
-# Narrative
+## Narrative
