@@ -1,14 +1,14 @@
 main:
-  - title: "Professional Self-Assessment"
+  - title: "Self-Assessment"
     url: /
 
   - title: "Code Review"
     url: /code-review/
 
-  - title: "Software Design and Engineering"
+  - title: "Software Design"
     url: /software-design/
 
-  - title: "Algorithms and Data Structures"
+  - title: "Algorithms"
     url: /algorithms/
 
   - title: "Databases"
