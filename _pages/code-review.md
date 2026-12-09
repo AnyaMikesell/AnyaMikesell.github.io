@@ -2,9 +2,9 @@
 
 ---
 title: "Code Review"
+type: pages
 layout: single
 permalink: /code-review/
-toc: true
 ---
 
 # Overview
