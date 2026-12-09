@@ -2,15 +2,15 @@
 title: "Software Design and Engineering"
 layout: single
 permalink: /software-design/
-toc: true
 ---
 
 
 # Original Artifact
-
+work in progress...
 
 # Enhanced Artifact
-
+work in progress...
 
 # Narrative
 <!--FINISH-->
+work in progress...
