@@ -4,10 +4,10 @@ layout: single
 permalink: /code-review/
 ---
 
-# Overview
+## Overview
 <!-- Provide very brief overview of code review contents and flow -->
 
-# Informal Code Review
+## Informal Code Review
 <!--Iframe container to embed YouTube Code Review video using protected access link -->
 <div style="position: relative; padding-bottom: 56.25%; height: 0;">
    <iframe width="560" height="315" 
@@ -20,8 +20,8 @@ permalink: /code-review/
    </iframe>
 </div>
 
-# Results
-## Artifact One
+## Results
+### Artifact One
 <!-- Very briefly list major identified errors/bugs/concerns/inefficiencies -->
 
 ## Artifact Two
