@@ -11,3 +11,17 @@ plugins:
 
 include:
   - _pages
+
+footer:
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/AnyaMikesell"
+
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "linkedin.com/in/anya-mikesell-bb02b1205"
+
+    - label: "Email"
+      icon: "fab fa-fw fa-envelope"
+      url: "mailto:amm5112@outlook.com"
