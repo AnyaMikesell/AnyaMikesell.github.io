@@ -11,7 +11,15 @@ toc: true
 <!-- Provide very brief overview of code review contents and flow -->
 
 # Informal Code Review
-<!-- Video goes here -->
+<!--Iframe container to embed YouTube Code Review video using protected access link -->
+<div style="position: relative; padding-bottom: 56.25%; height: 0;">
+   <iframe
+      src="https://youtu.be/kLPGGzPfleg"
+      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+      frameborder="0"
+      allowfullscreen>
+   </iframe>
+</div>
 
 # Results
 ## Artifact One
