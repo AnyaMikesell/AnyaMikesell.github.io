@@ -1,12 +1,17 @@
 ---
-layout: default
-title: "Anya Mikesell ePortfolio"
+layout: single
+title: "Professional Self-Assessment"
+permalink: /
+toc: true
+toc_sticky: true
 ---
 
+<!--
 <center>
    <h1>Computer Science Capstone ePortfolio</h1>
    <h2>SNHU - CS499</h2>
 </center>
+-->
 
 ---
 
