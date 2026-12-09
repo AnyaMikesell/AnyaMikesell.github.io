@@ -1,3 +1,9 @@
-theme: jekyll-theme-cayman
-title: Anya Mikesell ePortfolio - Homepage
-description: This GitHub Pages Website Will Host my Computer Science Capstone Portfolio.
+title: "Anya Mikesell ePortfolio"
+description: "Computer Science Capstone Portfolio"
+
+remote_theme: "mmistakes/minimal-mistakes"
+
+minimal_mistakes_skin: "dark"
+
+plugins:
+  - jekyll-include-cache
