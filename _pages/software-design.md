@@ -5,12 +5,12 @@ permalink: /software-design/
 ---
 
 
-# Original Artifact
+## Original Artifact
 work in progress...
 
-# Enhanced Artifact
+## Enhanced Artifact
 work in progress...
 
-# Narrative
+## Narrative
 <!--FINISH-->
 work in progress...
