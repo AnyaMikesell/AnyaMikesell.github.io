@@ -2,16 +2,20 @@ title: "Anya Mikesell"
 subtitle: "Computer Science ePortfolio"
 description: "Computer Science Capstone Portfolio"
 
+# Set theme
 remote_theme: "mmistakes/minimal-mistakes"
 
+# Set skin for theme
 minimal_mistakes_skin: "dark"
 
 plugins:
   - jekyll-include-cache
 
+# Enables multi page site using files in _pages
 include:
   - _pages
 
+# Customize footer social links
 footer:
   links:
     - label: "GitHub"
@@ -26,5 +30,6 @@ footer:
       icon: "fas fa-fw fa-envelope"
       url: "mailto:amm5112@outlook.com"
 
+# Hide theme's built in 'feed' button in footer
 atom_feed:
   hide: true
