@@ -23,7 +23,7 @@ footer:
       url: "linkedin.com/in/anya-mikesell-bb02b1205"
 
     - label: "Email"
-      icon: "fab fa-fw fa-solid fa-envelope"
+      icon: "fas fa-fw fa-envelope"
       url: "mailto:amm5112@outlook.com"
 
 atom_feed:
