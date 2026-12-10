@@ -1,0 +1,11 @@
+---
+---
+
+@import "minimal-mistakes";
+
+// Edit site footer to use expected capitalization, not all caps
+.page_footer a,
+.page_footer-follow a,
+.page_footer-follow li a {
+  text-transform: none !important;
+}
