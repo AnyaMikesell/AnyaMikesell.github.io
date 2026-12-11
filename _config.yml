@@ -24,7 +24,7 @@ footer:
 
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
-      url: "linkedin.com/in/anya-mikesell-bb02b1205"
+      url: "https://linkedin.com/in/anya-mikesell-bb02b1205"
 
     - label: "Email"
       icon: "fas fa-fw fa-envelope"
