@@ -2,7 +2,7 @@
 title: "Professional Self-Assessment"
 layout: single
 header:
-  overlay_image: /assets/images/Fortbragg_CA_2019_Bridge.png
+  overlay_image: /assets/images/Fortbragg_CA_Sunset.png
   overlay_filter: 0.5
 excerpt: >
   Computational Graphics and Visualization <br> Technical Art <br> Simulation Engineering
