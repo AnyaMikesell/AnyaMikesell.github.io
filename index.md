@@ -2,10 +2,10 @@
 title: "Professional Self-Assessment"
 layout: single
 header:
-  overlay_image: /assets/images/UnityScene_UpdateSpherePositions.png
+  overlay_image: /assets/images/CS330_UnityScene_SimulationSnapshot.png
   overlay_filter: 0.35
 excerpt: >
-  Computational Graphics and Visualization &bull; Technical Art &bull; Simulation Engineering
+  Computational Graphics &bull; Technical Art &bull; Simulation Engineering
 permalink: /
 toc: true
 toc_sticky: true
