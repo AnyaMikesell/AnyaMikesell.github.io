@@ -3,7 +3,7 @@ title: "Professional Self-Assessment"
 layout: single
 header:
   overlay_color: "#000"
-  overlay_filter: 0.5
+  overlay_filter: 0.35
 excerpt: >
   Computational Graphics and Visualization <br> Technical Art <br> Simulation Engineering
 permalink: /
