@@ -23,6 +23,7 @@ This build allows users to interact with the enhanced Unity scene and lava lamp 
 
 ### Demo Controls
 **For basic camera movement, the right mouse button must be clicked and held down.**
+
 | Action | Input |
 | :--- | :--- |
 | Quit / Exit / End Demo | Press 'Esc' |
