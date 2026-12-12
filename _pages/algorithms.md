@@ -33,8 +33,8 @@ Therefore, to demonstrate my skills in algorithms and data structures, my plan f
 *<b>Simulation Performance With a Varying Number of Spheres</b>*
 
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Number of Spheres | Merging Enabled | Total Pairwise Checks Possible | Average Time Per Step (ms) | Theoretical Asymptotic Growth Ratio | Theoretical Exact Operation Growth Ratio | Measured Growth Ratio |
-| (n) |  | $\frac{n(n - 1)}{2}$ | time(n) | $\frac{n_2<sup>2</sup>}{n_1<sup>2</sup>}$ | $$\frac{\frac{n_2(n_2 - 1)}{2}}{\frac{n_1(n_1 - 1)}{2}}$$ | $\frac{time(n_2)}{time(n_1)} |
+| Number of Spheres<br>$(n)$ | Merging Enabled | Total Pairwise Checks Possible<br>$\frac{n(n - 1)}{2}$ | Average Time Per Step (ms)<br>$\text{time}(n)$ | Theoretical Asymptotic Growth Ratio<br>$\frac{n_2^2}{n_1^2}$ | Theoretical Exact Operation Growth Ratio<br>$\frac{n_2(n_2 - 1)}{n_1(n_1 - 1)}$ | Measured Growth Ratio<br>$\frac{\text{time}(n_2)}{\text{time}(n_1)}$ |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | 5 | FALSE | 10 | 0.004 | 1.000 | 1.000 | 1.000 |
 | 10 | FALSE | 45 | 0.011 | 4.000 | 4.500 | 2.862 |
 | 15 | FALSE | 105 | 0.023 | 2.250 | 2.333 | 2.078 |
@@ -57,7 +57,12 @@ For the intended 5-15 sphere range, however, the simulation remained efficient. 
 Alternative approaches such as sweep and prune or spatial partitioning, while preferable for larger applications and simulations involving larger environments, would be counterproductive for this implementation. Introducing a spatial grid, hash set, or octree would introduce additional architectural complexity and potentially reduce the efficiency of the simulation by requiring per-frame bounding box updates and runtime heap allocations. Therefore, despite the performance gains for larger applications, the current brute-force collision detection approach remains the optimal implementation for a simulation of this caliber.
 
 ### Demonstrated Skills
-
+* Software Architecture and Object-Oriented Design
+* Data Structures and Algorithm Design
+* Physics-Based and Mathematical Programming
+* Algorithmic Problem-Solving and Optimization
+* Performance Analysis and Testing
+* Technical Research and Independent Development
 
 
 ### Course Outcome Achievement
