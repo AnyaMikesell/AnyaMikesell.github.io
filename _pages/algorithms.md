@@ -30,8 +30,10 @@ gallery:
 <b>Enhanced Artifact</b>
 <br>[View the enhanced artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/enhanced)
 
+<b>Enhancement Narrative</b>
+<br>[View the full enhancement narrative on GitHub](https://github.com/AnyaMikesell/CS499/blob/cs330-3d-graphics-scene/narratives/Algorithms_Data_Structures_Narrative_AMikesell.pdf)
+
 ## Narrative and Enhancement Overview
-[View the full narrative here](https://github.com/AnyaMikesell/CS499/blob/cs330-3d-graphics-scene/narratives/Algorithms_Data_Structures_Narrative_AMikesell.pdf)
 ### Artifact Description
 The original artifact chosen for this enhancement is the SceneManager.cpp file created within the CS-330: Computational Graphics and Visualization course. This is the same artifact that was utilized for the software design and engineering enhancement. This artifact was originally created in December 2025 as part of a course project in which a real-life static scene was recreated using OpenGL 3D graphics development. This specific file contained the functionality necessary to prepare and render the scene, including loading and creating textures and materials, configuring lighting, and rendering scene objects. For the first enhancement, this scene was migrated to Unity using C# scripts. The second enhancement improved upon this Unity implementation through the addition of dynamic simulation behavior and additional user interaction capabilities.
 
