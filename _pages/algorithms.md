@@ -28,6 +28,7 @@ This build allows users to interact with the enhanced Unity scene and lava lamp 
 | :--- | :--- |
 | Quit / Exit / End Demo | Press 'Esc' |
 | Toggle Sphere Merging | On-Screen Button |
+| Restart Simulation | On-Screen Button |
 | Switch to Perspective View | Press 'p' |
 | Switch to Orthographic View | Press 'o' |
 | Orbit Camera | Right Mouse Button + Drag |
