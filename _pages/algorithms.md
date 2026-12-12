@@ -33,7 +33,7 @@ Therefore, to demonstrate my skills in algorithms and data structures, my plan f
 *<b>Simulation Performance With a Varying Number of Spheres</b>*
 
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Number of Spheres<br>$`(n)`$ | Merging Enabled | Total Pairwise Checks Possible<br>$`\frac{n(n - 1)}{2}`$ | Average Time Per Step (ms)<br>$`\text{time}(n)`$ | Theoretical Asymptotic Growth Ratio<br>$`\frac{n_2^2}{n_1^2}`$ | Theoretical Exact Operation Growth Ratio<br>$`\frac{n_2(n_2 - 1)}{n_1(n_1 - 1)}`$ | Measured Growth Ratio<br>$`\frac{\text{time}(n_2)}{\text{time}(n_1)}`$ |
+| Number of Spheres | Merging Enabled | Total Pairwise Checks Possible | Average Time Per Step (ms) | Theoretical Asymptotic Growth Ratio | Theoretical Exact Operation Growth Ratio | Measured Growth Ratio |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | 5 | FALSE | 10 | 0.004 | 1.000 | 1.000 | 1.000 |
 | 10 | FALSE | 45 | 0.011 | 4.000 | 4.500 | 2.862 |
@@ -49,6 +49,12 @@ Therefore, to demonstrate my skills in algorithms and data structures, my plan f
 | 60 | TRUE | 1770 | 0.169 | 4.000 | 4.069 | 3.818 |
 | 100 | TRUE | 4950 | 0.545 | 2.778 | 2.797 | 3.225 |
 | 200 | TRUE | 19900 | 2.420 | 4.000 | 4.020 | 4.438 |
+
+**Formulas:**
+* **Total Pairwise Checks:** $`\frac{n(n - 1)}{2}`$
+* **Theoretical Asymptotic Growth Ratio:** $`\frac{n_2^2}{n_1^2}`$
+* **Theoretical Exact Operation Growth Ratio:** $`\frac{\frac{n_2(n_2 - 1)}{2}}{\frac{n_1(n_1 - 1)}{2}}`$
+* **Measured Growth Ratio:** $`\frac{\text{time}(n_2)}{\text{time}(n_1)}`$
 
 The empirical results of this analysis confirmed the expected quadratic (O(n<sup>2</sup>)) time complexity while demonstrating efficient execution within the intended 5-15 sphere range. As demonstrated in the above table, as the sphere counts approached the 60-200 range, due to a higher frequency of collisions, the measured growth ratio very closely followed the expected quadratic growth. For example, doubling the number of spheres from 100 to 200 resulted in measured ratios of 4.438 and 3.980, reflecting the performance with and without merging enabled, respectively. When compared to the theoretical asymptotic and exact operation growth ratios of 4.000 and 4.020, it is clear that these values closely align with the expected quadratic time complexity for the collision detection and resolution algorithm. 
 
