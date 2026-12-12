@@ -25,26 +25,28 @@ Therefore, to demonstrate my skills in algorithms and data structures, my plan f
 
 #### Original Collision Detection Algorithm Proposal
 
+```
 HandleCollisions() {
-			UpdateSpherePositions()
-			FOR EACH sphere
-				CheckWallCollision()
-				IF collision
-					AdjustPosition()
+	UpdateSpherePositions()
+	FOR EACH sphere
+		CheckWallCollision()
+		IF collision
+			AdjustPosition()
+		END IF
+		FOR EACH subsequent sphere
+			CheckSphereCollision()
+			IF collision
+				CalcOverlap()
+				IF overlap >= mergeThreshold
+					mergeSpheres()
+				ELSE
+					separateSpheres()
 				END IF
-				FOR EACH subsequent sphere
-					CheckSphereCollision()
-					IF collision
-						CalcOverlap()
-						IF overlap >= mergeThreshold
-							mergeSpheres()
-						ELSE
-							separateSpheres()
-						END IF
-					END IF
-				END FOR
-			END FOR
-		}
+			END IF
+		END FOR
+	END FOR
+}
+```
 
 #### Final Collision Detection Algorithm
 
@@ -172,7 +174,7 @@ Alternative approaches such as sweep and prune or spatial partitioning, while pr
 * **Performance Analysis and Testing:** These improvements demonstrate my ability to develop automated performance tests, analyze empirical data, compare measured performance against theoretical time-complexity predictions, and use profiling tools to evaluate memory overhead and execution efficiency.
 * **Technical Research and Independent Development:** These improvements demonstrate my ability to research unfamiliar technical concepts, evaluate alternative implementation approaches, and independently develop computational solutions that balance theoretical accuracy, realistic performance, and visual quality.
 
-
+![Centered image](/assets/images/orthographic_view.png){: .align-center}
 
 ### Course Outcome Achievement
 The initial goal for this enhancement was to achieve course outcomes 2, 3, and 4. These outcomes involve the delivery of professional technical communication and the use of algorithmic principles and innovative skills, tools, and techniques in the design of computational solutions. Course outcome 2 was previously addressed through my oral code review, first enhancement narrative, and the use of thorough file header and C# documentation comments throughout enhancement one. This enhancement further achieves this outcome through the continued use of embedded C# documentation comments and thorough file header documentation.
