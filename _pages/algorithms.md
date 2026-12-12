@@ -14,6 +14,7 @@ toc_label: "Contents"
 [View my enhanced artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/enhanced)
 
 ## Narrative and Enhancement Overview
+[View the full narrative here](https://github.com/AnyaMikesell/CS499/blob/cs330-3d-graphics-scene/narratives/Algorithms_Data_Structures_Narrative_AMikesell.pdf)
 ### Artifact Description
 The original artifact chosen for this enhancement is the SceneManager.cpp file created within the CS-330: Computational Graphics and Visualization course. This is the same artifact that was utilized for the software design and engineering enhancement. This artifact was originally created in December 2025 as part of a course project in which a real-life static scene was recreated using OpenGL 3D graphics development. This specific file contained the functionality necessary to prepare and render the scene, including loading and creating textures and materials, configuring lighting, and rendering scene objects. For the first enhancement, this scene was migrated to Unity using C# scripts. The second enhancement improved upon this Unity implementation through the addition of dynamic simulation behavior and additional user interaction capabilities.
 
@@ -51,10 +52,10 @@ Therefore, to demonstrate my skills in algorithms and data structures, my plan f
 | 200 | TRUE | 19900 | 2.420 | 4.000 | 4.020 | 4.438 |
 
 **Formulas:**
-* **Total Pairwise Checks:** $`\frac{n(n - 1)}{2}`$
-* **Theoretical Asymptotic Growth Ratio:** $`\frac{n_2^2}{n_1^2}`$
-* **Theoretical Exact Operation Growth Ratio:** $`\frac{(n_2(n_2 - 1))/2}{(n_1(n_1 - 1))/2}`$
-* **Measured Growth Ratio:** $`\frac{\text{time}(n_2)}{\text{time}(n_1)}`$
+* **Total Pairwise Checks:** <i>n</i>(<i>n</i> − 1) / 2
+* **Theoretical Asymptotic Growth Ratio:** (<i>n</i><sub>2</sub><sup>2</sup>) / (<i>n</i><sub>1</sub><sup>2</sup>)
+* **Theoretical Exact Operation Growth Ratio:** [<i>n</i><sub>2</sub>(<i>n</i><sub>2</sub> − 1) / 2] / [<i>n</i><sub>1</sub>(<i>n</i><sub>1</sub> − 1) / 2]
+* **Measured Growth Ratio:** time(<i>n</i><sub>2</sub>) / time(<i>n</i><sub>1</sub>)
 
 The empirical results of this analysis confirmed the expected quadratic (O(n<sup>2</sup>)) time complexity while demonstrating efficient execution within the intended 5-15 sphere range. As demonstrated in the above table, as the sphere counts approached the 60-200 range, due to a higher frequency of collisions, the measured growth ratio very closely followed the expected quadratic growth. For example, doubling the number of spheres from 100 to 200 resulted in measured ratios of 4.438 and 3.980, reflecting the performance with and without merging enabled, respectively. When compared to the theoretical asymptotic and exact operation growth ratios of 4.000 and 4.020, it is clear that these values closely align with the expected quadratic time complexity for the collision detection and resolution algorithm. 
 
