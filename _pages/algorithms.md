@@ -71,7 +71,20 @@ The use of limited variable scopes, access modifiers, and read-only type modifie
 * **Research and Computational Problem-Solving:** This experience improved my ability to research unfamiliar concepts, evaluate existing implementations, and adapt techniques from various approaches and concepts to produce computational solutions that meet specific project requirements.
 
 #### Enhancement Challenges
+* **Balancing Realistic Physics With Visual Behavior:** I attempted to recreate real-world lava lamp physics too literally, which introduced unexpected performance and behavioral issues. Resolving such issues required a balance between theoretical physics calculations and abstract implementations to produce more visually realistic results.
+* **Preventing Excessive Sphere Merging:** Initially, the spheres were merging too frequently and quickly, producing bouncy behavior rather than fluid-like movement. I addressed this through the implementation of multiple merge conditions and timed delays, effectively regulating sphere interactions.
+* **Managing Sphere Sizes and Lamp Boundaries:** Repeated sphere merging resulted in some spheres exceeding the lava lamp's boundaries due to an incorrectly calculated maximum sphere radius. I addressed this issue by correcting the radius calculation, implementing positional clamping within the lamp's inner walls, and preventing merges that would exceed the permitted size.
+* **Implementing Consistent Horizontal Oscillations:** The sine wave oscillations initially caused carbonation-like movement as the initial parameters were excessive for my scene's relatively small environment. Resolving this issue required repeated experimentation, which also revealed that the oscillation calculations had been overwriting the positional corrections given to spheres upon collision separations. I resolved this additional issue by introducing separate horizontal positional attributes representing the spheres' oscillation centers.
+* **Preventing Unnatural Collision Behavior:** The initial collision resolution functionality caused the spheres to appear as though they were bouncing off one another and the lamp walls. While projecting the spheres along their collision normals provided significant improvements in this area, additional experimentation with fixed timestep sub-steps and velocity dampening was necessary to produce smoother sphere-to-sphere collision resolutions.
+* **Finding Appropriate Merging Conditions:** To reduce the frequency and abruptness of the initial merging behavior, multiple merge conditions were implemented. Initially, however, such conditions were too restrictive and resulted in very few merges. While less restrictive conditions resulted in appropriate merge frequencies, I preferred the visual appearance of the simulation without merging behavior. As such, I addressed this behavior by implementing a user-controlled toggle button that allows users to enable to disable sphere merging. 
 
+
+## Future Improvements
+* **Sphere Deformation:** Sphere deformation logic could be implemented to allow the wax spheres to compress, elongate, and morph as they move and interact with one another. This would produce more realistic fluid-like behavior for the melted wax.
+* **Merged Sphere Splitting:** In addition to separating colliding spheres, this simulation could be improved through additional functionality that allows larger spheres to split into multiple smaller spheres. This would provide more realistic wax behavior as the spheres heat up and move throughout the lamp.
+* **More Advanced Fluid Simulation:** More advanced techniques such as metaballs or custom shaders could be implemented to produce smoother transitions between spheres and improve the visual appearance of the liquid wax.
+* **Enhanced Sphere Interactions:** The existing merging and separation conditions could be expanded to support more complex interactions between spheres, including deformation during merging and more natural separation and splitting behavior.
+* **Conformation to Lamp Shape:** Additional functionalities could be implemented to allow the spheres to deform and visually conform to the lamp's shape upon reaching the top or bottom of the glass cylinder.
 
 ## Playable Demo Build
 Demo the enhanced Unity scene and lava lamp simulation directly from your browser:
@@ -105,5 +118,6 @@ This build allows users to interact with the enhanced Unity scene and lava lamp 
 * Physics-based wax sphere simulation
 * Collision detection and resolution
 * Sphere merging and separation behavior
-* Interactive camera controlls
+* Interactive camera controls
 * User-controlled merge behavior
+* User-controlled simulation reset behavior
