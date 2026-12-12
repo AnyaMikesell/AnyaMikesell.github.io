@@ -23,6 +23,107 @@ The selection of this artifact was made based on its relevance to my career aspi
 
 Therefore, to demonstrate my skills in algorithms and data structures, my plan for this second enhancement was to transform this artifact into a dynamic scene through the implementation of a custom 3D real-time lava lamp wax sphere simulation algorithm. Specifically, this plan involved the implementation of a custom brute-force collision-detection and resolution algorithm enabling dynamic wax sphere movement and interaction. The goal for this enhancement was to demonstrate my ability to design and implement physics-based simulation systems using custom algorithmic solutions. 
 
+#### Original Collision Detection Algorithm Proposal
+
+HandleCollisions() {
+			UpdateSpherePositions()
+			FOR EACH sphere
+				CheckWallCollision()
+				IF collision
+					AdjustPosition()
+				END IF
+				FOR EACH subsequent sphere
+					CheckSphereCollision()
+					IF collision
+						CalcOverlap()
+						IF overlap >= mergeThreshold
+							mergeSpheres()
+						ELSE
+							separateSpheres()
+						END IF
+					END IF
+				END FOR
+			END FOR
+		}
+
+#### Final Collision Detection Algorithm
+
+```
+private void HandleCollisions()
+{
+    for (int i = 0; i < m_waxSpheres.Count; i++)
+    {
+        // Check for sphere-wall collisions
+        if (CollisionHelper.CheckSphereWallCollision(m_waxSpheres[i], m_lavaLampData))
+        {
+            // Adjust sphere positions to gently slide against wall to resolve collision
+            AdjustSpherePosition(i);
+        }
+
+        for (int j = i + 1; j < m_waxSpheres.Count; j++)
+        {
+            // Check for sphere-sphere collisions
+            if (!CollisionHelper.CheckSphereSphereCollision(
+                m_waxSpheres[i].Position,
+                m_waxSpheres[i].Radius,
+                m_waxSpheres[j].Position,
+                m_waxSpheres[j].Radius))
+            {
+                continue;
+            }
+           
+            float overlap = CollisionHelper.CalculateSphereOverlap(
+                m_waxSpheres[i].Position, 
+                m_waxSpheres[i].Radius, 
+                m_waxSpheres[j].Position, 
+                m_waxSpheres[j].Radius);
+            
+            // Allows spheres to overlap up to 1/4 the smaller sphere's radius; improves realism
+            float minRadius = Mathf.Min(m_waxSpheres[i].Radius, m_waxSpheres[j].Radius);
+            float allowedOverlap = 0.25f * minRadius;
+
+            // Don't do anything if sphere-sphere overlap does NOT exceed allowed overlap
+            if (overlap <= allowedOverlap)
+            {
+                continue;
+            }
+
+            // For separation behavior; MergeSpheres calls SeparateSpheres if merging will cause collision
+            float excessOverlap = overlap - allowedOverlap;
+
+            // Prevent merging behavior at the very beginning of simulation
+            if (m_elapsedMergeTime < m_mergeUnlockTime)
+            {
+                m_elapsedMergeTime += Time.fixedDeltaTime;
+                continue;
+            }
+
+            if (CanSpheresMerge(m_waxSpheres[i], m_waxSpheres[j], overlap, minRadius))
+            {
+                if (MergeSpheres(i, j, excessOverlap, m_separationFactor))
+                {
+                    m_timeSinceLastMerge = 0f;
+                    return;
+                }
+            }
+
+            // If spheres are slow enough to merge but not overlapping enough to merge
+            else if (IsVelocityLow(m_waxSpheres[i], m_waxSpheres[j]))
+            {
+                continue;
+            }
+
+            // If velocity is too high, gently separate the spheres
+            // so they slide past eachother without popping or jumping off
+            else
+            {
+                SeparateSpheres(i, j, excessOverlap, m_separationFactor);
+            }
+        }
+    }
+}
+```
+
 ### Artifact Improvements
 * **Improved Software Architecture and Organization:** I refactored the existing implementation to improve the separation of concerns (SOC), reduce redundancies, and improve maintainability. I also introduced helper classes, including WaxSphereGenerator, LavaLampData, and TaperedCylinderHelper, while removing all hardcoded placement values in favor of mathematically derived values, ensuring procedural object placement.
 * **Implemented Modular Simulation Structures:** I implemented a dedicated WaxSphereSimulation class, WaxSphere struct, and a shared collection of sphere instances to centralize simulation management. I also utilized read-only properties, reusable helper methods, and a dynamically sized list to improve organization, reduce memory overhead, and simplify sphere management.
@@ -64,12 +165,13 @@ For the intended 5-15 sphere range, however, the simulation remained efficient. 
 Alternative approaches such as sweep and prune or spatial partitioning, while preferable for larger applications and simulations involving larger environments, would be counterproductive for this implementation. Introducing a spatial grid, hash set, or octree would introduce additional architectural complexity and potentially reduce the efficiency of the simulation by requiring per-frame bounding box updates and runtime heap allocations. Therefore, despite the performance gains for larger applications, the current brute-force collision detection approach remains the optimal implementation for a simulation of this caliber.
 
 ### Demonstrated Skills
-* **Software Architecture and Object-Oriented Design:** These improvements demonstrate my ability to evaluate existing software architecture and implement modular, reusable, and maintainable solutions through separation of concerns (SOC), encapsulation, and appropriate class and data structure designs. 
-* **Data Structures and Algorithm Design:** These improvements demonstrate my ability to evaluate computational requirements, memory overhead, and performance trade-offs when selecting appropriate data structures and implementing iterative algorithms. 
+* **Software Architecture and Object-Oriented Design:** These improvements demonstrate my ability to evaluate existing software architectures and implement modular, data-driven, reusable, and maintainable solutions through a separation of concerns (SOC), encapsulation, and appropriate class and data structure designs. 
+* **Data Structures and Algorithm Design:** These improvements demonstrate my ability to evaluate computational requirements, memory overhead, and performance trade-offs when determining appropriate data structures and implementing iterative algorithms. 
 * **Physics-Based and Mathematical Programming:** These improvements demonstrate my ability to research, understand, and apply mathematical principles, physics, thermodynamics, and fluid dynamics to develop realistic computational solutions.
 * **Algorithmic Problem-Solving and Optimization:** These improvements demonstrate my ability to design and implement collision detection, collision resolution, merging, and separation algorithms while considering computational efficiency and memory constraints.
 * **Performance Analysis and Testing:** These improvements demonstrate my ability to develop automated performance tests, analyze empirical data, compare measured performance against theoretical time-complexity predictions, and use profiling tools to evaluate memory overhead and execution efficiency.
-* **Technical Research and Independent Development:** These improvements demonstrate my ability to research unfamiliar technical concepts, evaluate alternative implementation approaches, and independently develop solutions that balance theoretical correctness, practical performance, and visual quality.
+* **Technical Research and Independent Development:** These improvements demonstrate my ability to research unfamiliar technical concepts, evaluate alternative implementation approaches, and independently develop computational solutions that balance theoretical accuracy, realistic performance, and visual quality.
+
 
 
 ### Course Outcome Achievement
