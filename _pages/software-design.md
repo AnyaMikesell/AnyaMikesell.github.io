@@ -26,11 +26,11 @@ This artifact was initially chosen due to its alignment with my career aspiratio
 
 ### Artifact Improvements
 * **Improved Software Architecture and Organization:** I migrated the original monolithic OpenGL implementation to a modular, component-based Unity architecture. In doing so, I separated the application's responsibilities into dedicated classes and components, introduced an organized project hierarchy, and utilized root GameObjects to group related scene objects.
-* **Generic Asset Management:** 
-* **Implemented Reusable Factory and Utility Classes:** 
-* **Implemented Dynamic Positioning and Procedural Generation:** 
-* **Improved Error Handling and Defensive Programming:** 
-* **Adopted Modern Unity Development Practices:**
+* **Generic Asset Management:** In completing this architectural restructuring, I implemented a generic AssetManager class to load, manage, and provide shared access to materials and custom shape meshes. This replaced the original hardcoded resource definitions with dynamically loaded assets stored in dictionaries, reducing redundant asset instantiation while improving resource management.
+* **Implemented Reusable Factory and Utility Classes:** I implemented dedicated factory and helper classes, including MeshBuilder, LightingManager, BuildingHelper, and TransformHelper, to centralize repetitive operations and improve reusability and scalability.
+* **Implemented Dynamic Positioning and Procedural Generation:** I replaced the original hardcoded transformation values with named constants and mathematically derived relative position values. In addition, I implemented procedural generation for the lava lamp wax spheres, incorporating randomized sizes and positions along with conditional constraints to prevent excessive sphere sizes, positions exceeding the lava lamp boundaries, and excessive sphere overlap.
+* **Improved Error Handling and Defensive Programming:** I utilized null validation, bounds checks, generation limits, loop iteration limits, exception-safe library functions, and mathematical clamping to prevent invalid operations and improve application stability.
+* **Adopted Modern Unity Development Practices:** I replaced several manually implemented OpenGL workflows with Unity editor functionalities, including asset and mesh creations, while adhering to Unity's recommended development practices and Microsoft's C# development guidelines.
 
 **Improved Artifact Architecture**
 
@@ -130,22 +130,39 @@ This artifact was initially chosen due to its alignment with my career aspiratio
 ```
 
 ### Demonstrated Skills
-* 
+* **Software Architecture and Object-Oriented Design:**
+* **Generic Programming and Code Reusability:**
+* **Data Structures and Resource Management:**
+* **Mathematical and Procedural Programming:**
+* **Defensive Programming and Error Handling:**
+* **Technical Adaptability and Software Migration:**
 
 ### Course Outcome Achievement
 The goal for this enhancement was to achieve course outcomes 2, 3, and 4, involving professional technical communication, designing computational solutions using algorithmic principles, and utilizing innovative techniques, skills, and tools in computing solutions. Through the use of embedded C# documentation comments in XML, my completed code review, and my thorough file header comments, course outcome 2 has been achieved. Through the use of mathematical, rule-based, and algorithmic procedural generation techniques, as well as my consideration of memory and graphics trade-offs, course outcomes 3 and 4 have also been achieved. Course outcome 4, however, is also demonstrated through the overall migration process as I recreated this program within a modern graphics engine while following current Unity recommendations and guidelines. While the expected course outcomes have been achieved, this enhancement also demonstrated some competency with course outcome number 5 as I maintained a security mindset and implemented several defensive programming techniques. For example, my implementations intentionally consider privacy, encapsulation, and resource integrity through the use of limited variable scopes, shared object instances, and modular design, as well as private, static, and read only class members and data structures.
 
 ### Enhancement Reflection
 #### What I learned
-* 
+* **Unity and C# Development:**
+* **Modern Graphics Development Pipelines:**
+* **Generic Programming and Abstraction:**
+* **Coordinate Systems and Transformations:**
+* **Memory Management and Resource Optimization:**
+* **Architectural Planning and Design Principles:**
 
 #### Enhancement Challenges
-* 
-
+* **Adapting to an Unfamiliar Development Environment:**
+* **Graphics Rendering and Z-Fighting:**
+* **Procedural Generation Constraints:**
+* **Custom Mesh Development:**
+* **Architectural Planning and Implementation:**
+* **Balancing Project Scope and Time Constraints:**
 
 ## Future Improvements
-* 
-
+* **Improved Custom Mesh Implementation:**
+* **Proper Decal Rendering:**
+* **Enhanced Procedural Generation:**
+* **Prefab Utilization:**
+* **More Comprehensive Architectural Planning:**
 
 ## Playable Demo Build
 Demo the enhanced Unity scene and lava lamp simulation directly from your browser:
@@ -181,3 +198,9 @@ This build allows users to interact with the enhanced Unity scene and lava lamp 
 * Sphere merging and separation behavior
 * Interactive camera controlls
 * User-controlled merge behavior
+
+*<b>Orthographic View Mode</b>*
+![Centered image](/assets/images/orthographic_view.png){: .align-center}
+
+*<b>Perspective View Mode</b>*
+![Centered image](/assets/images/perspective_view.png){: .align-center}
