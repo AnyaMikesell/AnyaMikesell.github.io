@@ -1,5 +1,5 @@
 ---
-title: "Professional Self-Assessment"
+title: "Anya Mikesell ePortfolio"
 layout: single
 header:
   overlay_image: /assets/images/Fortbragg_CA_2019_Bridge.png
@@ -15,7 +15,7 @@ toc_label: "Contents"
 <!--
 Uses right-sided table of contents; based on headers below.
 -->
-
+# Professional Self-Assessment
 
 ## Introduction
 ...
