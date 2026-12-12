@@ -5,6 +5,23 @@ permalink: /algorithms/
 toc: true
 toc_sticky: true
 toc_label: "Contents"
+gallery:
+  - url: /assets/images/orthographic_view.png
+    image_path: /assets/images/orthographic_view.png
+    alt: "Orthographic Camera View"
+    title: "Orthographic Camera View"
+  - url: /assets/images/perspective_view.png
+    image_path: /assets/images/perspective_view.png
+    alt: "Perspective Camera View"
+    title: "Perspective Camera View"
+  - url: /assets/images/left_side_view.png
+    image_path: /assets/images/left_side_view.png
+    alt: "Left Side Scene View"
+    title: "Left Side Scene View"
+  - url: /assets/images/right_side_view.png
+    image_path: /assets/images/right_sided_view.png
+    alt: "Right Side Scene View"
+    title: "Right Side Scene View"
 ---
 
 <b>Original Artifact</b>
@@ -171,3 +188,10 @@ This build allows users to interact with the enhanced Unity scene and lava lamp 
 * Interactive camera controls
 * User-controlled merge behavior
 * User-controlled simulation reset behavior
+
+<!-- 2x2 Grid of scene screenshot images -->
+
+<b>Final Unity Scene</b>
+<br>*Orthographic, perspective, left, and right scene views*
+
+{% include gallery layout="half" %}
