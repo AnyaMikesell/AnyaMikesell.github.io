@@ -34,6 +34,7 @@ Therefore, to demonstrate my skills in algorithms and data structures, my plan f
 
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | Number of Spheres | Merging Enabled | Total Pairwise Checks Possible | Average Time Per Step (ms) | Theoretical Asymptotic Growth Ratio | Theoretical Exact Operation Growth Ratio | Measured Growth Ratio |
+| (n) |  | $\frac{n(n - 1)}{2}$ | time(n) | $\frac{n_2<sup>2</sup>}{n_1<sup>2</sup>}$ | $$\frac{\frac{n_2(n_2 - 1)}{2}}{\frac{n_1(n_1 - 1)}{2}}$$ | $\frac{time(n_2)}{time(n_1)} |
 | 5 | FALSE | 10 | 0.004 | 1.000 | 1.000 | 1.000 |
 | 10 | FALSE | 45 | 0.011 | 4.000 | 4.500 | 2.862 |
 | 15 | FALSE | 105 | 0.023 | 2.250 | 2.333 | 2.078 |
