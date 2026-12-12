@@ -145,12 +145,12 @@ The goal for this enhancement was to achieve course outcomes 2, 3, and 4, involv
 
 ### Enhancement Reflection
 #### What I learned
-* **Unity and C# Development:**
-* **Modern Graphics Development Pipelines:**
-* **Generic Programming and Abstraction:**
-* **Coordinate Systems and Transformations:**
-* **Memory Management and Resource Optimization:**
-* **Architectural Planning and Design Principles:**
+* **Unity and C# Development:** Through this enhancement, I gained experience with Unity development, including its component-based and data-driven architectures, scripting API, asset management capabilities, and recommended development workflows.
+* **Modern Graphics Development Pipelines:** I learned how modern graphics engines simplify traditional graphics programming through editor-based asset creation, reusable components, and hierarchical scene organization.
+* **Generic Programming and Abstraction:** This experience improved my understanding of generic classes, methods, and reusable software architectures through the implementation of the generic AssetManager class and reusable utility classes.
+* **Coordinate Systems and Transformations:** I learned how Unity's coordinate system differs from that of OpenGL as Unity utilizes a left-handed coordinate system, as opposed to the right-handed system utilized by OpenGL. Additionally, I learned that Unity's world scale is interpreted in terms of meters, which directly impacts object scaling and transformations. I also learned that several Unity primitives lack customizable scaling options, necessitating uniform scaling for such objects. 
+* **Memory Management and Resource Optimization:** This experience improved my understanding of asset instantiation, shared resource references, memory allocation, and the value of avoiding unnecessary runtime object instantiations.
+* **Architectural Planning and Design Principles:** From this experience, I gained a stronger appreciation for designing detailed architectures that support separation of concerns (SOC), modularity, and designing reusable systems that are easily scalable and maintainable. 
 
 #### Enhancement Challenges
 * **Adapting to an Unfamiliar Development Environment:**
