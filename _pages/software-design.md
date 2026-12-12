@@ -26,7 +26,7 @@ gallery:
 
 
 <b>Original Artifact</b>
-<br>[View the relevant original artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/original)
+<br>[View the original artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/original)
 
 <b>Enhanced Artifact</b>
 <br>[View the enhanced artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/enhanced)
