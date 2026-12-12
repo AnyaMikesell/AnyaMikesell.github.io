@@ -3,6 +3,7 @@ title: "Algorithms and Data Structures"
 layout: single
 permalink: /algorithms/
 toc: true
+toc_sticky: true
 toc_label: "Contents"
 ---
 
@@ -27,9 +28,8 @@ Therefore, to demonstrate my skills in algorithms and data structures, my plan f
 ### Demonstrated Skills
 
 
-|  |  |  |  |  |  |  |
+
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|  |  |  |  |  |  |  |
 | Number of Spheres | Merging Enabled | Total Pairwise Checks Possible | Average Time Per Step (ms) | Theoretical Asymptotic Growth Ratio | Theoretical Exact Operation Growth Ratio | Measured Growth Ratio |
 | 5 | FALSE | 10 | 0.004 | 1.000 | 1.000 | 1.000 |
 | 10 | FALSE | 45 | 0.011 | 4.000 | 4.500 | 2.862 |
@@ -45,8 +45,6 @@ Therefore, to demonstrate my skills in algorithms and data structures, my plan f
 | 60 | TRUE | 1770 | 0.169 | 4.000 | 4.069 | 3.818 |
 | 100 | TRUE | 4950 | 0.545 | 2.778 | 2.797 | 3.225 |
 | 200 | TRUE | 19900 | 2.420 | 4.000 | 4.020 | 4.438 |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
 
 
 ### Course Outcome Achievement
@@ -63,7 +61,14 @@ The use of limited variable scopes, access modifiers, and read-only type modifie
 
 ### Enhancement Reflection
 #### What I learned
-
+* **Dynamic 3D Graphics Simulations and Animations:** I gained experience implementing dynamic 3D graphics and physics-based simulations/animations, building upon my existing knowledge regarding 2D collision detection.
+* **Fluid Dynamics and Thermodynamics:** To produce more realistic behavior, I researched the physics of real-world lava lamps. From this, I developed an understanding of buoyancy, viscous drag, density, thermal expansion, and temperature-dependent behavior, particularly in relation to the movement of lava lamp wax.
+* **Real-World Physics and Abstract Implementations:** From this experience, I learned that accurately recreating real-world physics does not necessarily produce visually realistic simulations. Rather, combining concrete physics calculations with abstract concepts often produces more convincing results.
+* **Fluid-Like Behavior:** I learned how to simulate fluid-like behavior using combinations of basic concepts such as sphere-sphere overlap, velocity, and temperature thresholds, as well as timed delays, resulting in smoother and more realistic movement.
+* **Sine Wave Oscillation:** In recreating semi-realistic lava lamp behavior, I learned how to simulate horizontal oscillations using sine waves. This process also highlighted the trade-offs between utilizing additional variables and managing memory overhead.
+* **Collision Resolution and Positional Corrections:** I learned how projecting objects along their collision normals can result in smoother, gliding motions, as opposed to abrupt positional corrections. In improving the collision resolution behavior, I also gained experience with using fixed timestep sub-steps and velocity dampening to produce smoother behavior improved collision stability.
+* **Automated Performance Testing:** I gained experience with the development of automated performance tests using Unity's Testing Framework and Test Runner tool to empirically evaluate and verify the theoretical time-complexity predictions for the collision detection and resolution algorithm.
+* **Research and Computational Problem-Solving:** This experience improved my ability to research unfamiliar concepts, evaluate existing implementations, and adapt techniques from various approaches and concepts to produce computational solutions that meet specific project requirements.
 
 #### Enhancement Challenges
 
