@@ -220,5 +220,7 @@ This build allows users to interact with the enhanced Unity scene and lava lamp 
 * User-controlled merge behavior
 
 <!-- 2x2 Grid of scene screenshot images -->
+<b>Final Unity Scene</b>
+*Orthographic, perspective, left, and right scene views*
 
-{% include gallery layout="half" caption="Final Unity Scene Stillshots" %}
+{% include gallery layout="half" %}
