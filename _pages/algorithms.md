@@ -7,10 +7,10 @@ toc_sticky: true
 toc_label: "Contents"
 ---
 
-## Original Artifact
+<b>Original Artifact</b>
 [View the relevant original artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/original)
 
-## Enhanced Artifact
+<b>Enhanced Artifact</b>
 [View my enhanced artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/enhanced)
 
 ## Narrative and Enhancement Overview
@@ -128,7 +128,6 @@ The use of limited variable scopes, access modifiers, and read-only type modifie
 * **Implementing Consistent Horizontal Oscillations:** The sine wave oscillations initially caused carbonation-like movement as the initial parameters were excessive for my scene's relatively small environment. Resolving this issue required repeated experimentation, which also revealed that the oscillation calculations had been overwriting the positional corrections given to spheres upon collision separations. I resolved this additional issue by introducing separate horizontal positional attributes representing the spheres' oscillation centers.
 * **Preventing Unnatural Collision Behavior:** The initial collision resolution functionality caused the spheres to appear as though they were bouncing off one another and the lamp walls. While projecting the spheres along their collision normals provided significant improvements in this area, additional experimentation with fixed timestep sub-steps and velocity dampening was necessary to produce smoother sphere-to-sphere collision resolutions.
 * **Finding Appropriate Merging Conditions:** To reduce the frequency and abruptness of the initial merging behavior, multiple merge conditions were implemented. Initially, however, such conditions were too restrictive and resulted in very few merges. While less restrictive conditions resulted in appropriate merge frequencies, I preferred the visual appearance of the simulation without merging behavior. As such, I addressed this behavior by implementing a user-controlled toggle button that allows users to enable to disable sphere merging. 
-
 
 ## Future Improvements
 * **Sphere Deformation:** Sphere deformation logic could be implemented to allow the wax spheres to compress, elongate, and morph as they move and interact with one another. This would produce more realistic fluid-like behavior for the melted wax.
