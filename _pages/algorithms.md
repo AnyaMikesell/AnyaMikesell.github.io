@@ -25,10 +25,10 @@ gallery:
 ---
 
 <b>Original Artifact</b>
-[View the relevant original artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/original)
+<br>[View the original artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/original)
 
 <b>Enhanced Artifact</b>
-[View my enhanced artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/enhanced)
+<br>[View the enhanced artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/enhanced)
 
 ## Narrative and Enhancement Overview
 [View the full narrative here](https://github.com/AnyaMikesell/CS499/blob/cs330-3d-graphics-scene/narratives/Algorithms_Data_Structures_Narrative_AMikesell.pdf)
