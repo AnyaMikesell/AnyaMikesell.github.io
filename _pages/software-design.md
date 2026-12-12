@@ -25,16 +25,16 @@ gallery:
 ---
 
 
-## Original Artifact
-[View the relevant original artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/original)
+<b>Original Artifact</b>
+<br>[View the relevant original artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/original)
 
-## Enhanced Artifact
-[View my enhanced artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/enhanced)
+<b>Enhanced Artifact</b>
+<br>[View my enhanced artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/enhanced)
+
+<b>Enhancement Narrative<b>
+<br>[View the full enhancement narrative on GitHub](https://github.com/AnyaMikesell/CS499/blob/cs330-3d-graphics-scene/narratives/Software_Design_Engineering_Narrative_AMikesell.pdf)
 
 ## Narrative and Enhancement Overview
-<!--FINISH this section-->
-[View the full narrative here](https://github.com/AnyaMikesell/CS499/blob/cs330-3d-graphics-scene/narratives/Software_Design_Engineering_Narrative_AMikesell.pdf)
-
 ### Artifact Description
 The original artifact utilized for this enhancement was the SceneManager.cpp file created within the CS-330: Computational Graphics and Visualization course. This file was originally completed in December 2025, with the purpose of preparing and rendering a static 3D recreation of a real-life 2D scene image using OpenGL. This single file included all of the necessary functionalities for creating OpenGL textures and materials, configuring lighting, and building and rendering scene objects. The original artifact also contained several hardcoded transformation values and resource definitions, redundant workflows, and repetitive processes, while lacking proper explanations for design decisions. In addition, this artifact contained several bugs, including the use of incorrect OpenGL functions, improper memory deallocation, redundant variable assignments, missing validation for return values and inputs, and missing handlers for invalid or unexpected conditions.
 
@@ -218,7 +218,9 @@ This build allows users to interact with the enhanced Unity scene and lava lamp 
 * Sphere merging and separation behavior
 * Interactive camera controlls
 * User-controlled merge behavior
+* User-controlled simulation reset behavior
 
+## Scene Views
 <!-- 2x2 Grid of scene screenshot images -->
 <b>Final Unity Scene</b>
 *Orthographic, perspective, left, and right scene views*
