@@ -146,26 +146,26 @@ The goal for this enhancement was to achieve course outcomes 2, 3, and 4, involv
 ### Enhancement Reflection
 #### What I learned
 * **Unity and C# Development:** Through this enhancement, I gained experience with Unity development, including its component-based and data-driven architectures, scripting API, asset management capabilities, and recommended development workflows.
-* **Modern Graphics Development Pipelines:** I learned how modern graphics engines simplify traditional graphics programming through editor-based asset creation, reusable components, and hierarchical scene organization.
+* **Modern Graphics Development Pipelines:** I learned how modern graphics engines simplify traditional graphics programming through editor-based asset creation, reusable prefabs and components, and hierarchical scene organization.
 * **Generic Programming and Abstraction:** This experience improved my understanding of generic classes, methods, and reusable software architectures through the implementation of the generic AssetManager class and reusable utility classes.
-* **Coordinate Systems and Transformations:** I learned how Unity's coordinate system differs from that of OpenGL as Unity utilizes a left-handed coordinate system, as opposed to the right-handed system utilized by OpenGL. Additionally, I learned that Unity's world scale is interpreted in terms of meters, which directly impacts object scaling and transformations. I also learned that several Unity primitives lack customizable scaling options, necessitating uniform scaling for such objects. 
+* **Coordinate Systems and Transformations:** I learned how Unity's coordinate system differs from that of OpenGL as Unity utilizes a left-handed coordinate system, as opposed to the right-handed system utilized by OpenGL. Additionally, I learned that Unity's world scale is interpreted in terms of meters, which directly impacts object scaling and transformations. In addition, while it is common for OpenGL created meshes to utilize initial world scales of (1, 1, 1), some Unity primitives deviate from this concept. I also learned that several Unity primitives lack non-uniform scaling functionalities, preventing desirable scaling. 
 * **Memory Management and Resource Optimization:** This experience improved my understanding of asset instantiation, shared resource references, memory allocation, and the value of avoiding unnecessary runtime object instantiations.
-* **Architectural Planning and Design Principles:** From this experience, I gained a stronger appreciation for designing detailed architectures that support separation of concerns (SOC), modularity, and designing reusable systems that are easily scalable and maintainable. 
+* **Architectural Planning and Design Principles:** From this experience, I gained a stronger appreciation for designing detailed architectures that support separation of concerns (SOC), modularity, and designing reusable systems that are easily scalable and maintainable. In addition, the limited time constraints and complexity of this migration highlighted the importance of following the YAGNI (You Aren't Gonna Need It), KISS (Keep it Simple, Stupid), and DRY (Don't Repeat Yourself) principles.
 
 #### Enhancement Challenges
-* **Adapting to an Unfamiliar Development Environment:**
-* **Graphics Rendering and Z-Fighting:**
-* **Procedural Generation Constraints:**
-* **Custom Mesh Development:**
-* **Architectural Planning and Implementation:**
-* **Balancing Project Scope and Time Constraints:**
+* **Adapting to an Unfamiliar Development Environment:** Due to my lack of previous experience with Unity and C#, I had to conduct extensive research throughout the enhancement process and perform repeated code refactoring as I discovered more appropriate library functions and modern implementation techniques.
+* **Graphics Rendering and Z-Fighting:** Throughout this process, I encountered challenges with decal rendering using Unity's DecalProjector component, resulting in significant rendering errors. Due to time constraints, I resolved these issues by implementing a similar method to the one utilized in the original OpenGL artifact, in which positional offsets were added to prevent Z-fighting. 
+* **Procedural Generation Constraints:** In implementing the procedural generation of the lava lamp wax spheres, the initial logic produced unrealistic results, including clustered positioning, insufficient variations in size, and spheres protruding past the lamp's glass. Resolving these issues required iterative refinements of the generation constraints and positioning calculations.
+* **Custom Mesh Development:** Since Unity does not provide readily available half torus, tapered cylinder, half sphere, cone, prism, or triangular pyramid shape meshes, I attempted to create my own using Unity's ProBuilder tool within the Unity editor. While the tapered  cylinder, half sphere, cone, and prism meshes were satisfactory, I encountered significant scaling and rendering issues with the half torus and triangular pyramid meshes. Due to this and the project time constraints, I was unable to recreate the candy cane object present within the original scene, despite attempting several alternative approaches.
+* **Architectural Planning and Implementation:** My initial architectural plan lacked several necessary functionalities and did not adequately separate certain responsibilities. Due to this, I had to introduce additional classes and refactor existing implementations throughout the migration process.
+* **Balancing Project Scope and Time Constraints:** The challenges associated with the custom mesh development and graphics rendering required adjustments to the original enhancement scope. Due to the limited development time provided and the significance of these challenges, I chose to prioritize architectural improvements, procedural generation, and the preservation of the original artifact's functionalities over spending excessive time on individual graphical elements. 
 
 ## Future Improvements
-* **Improved Custom Mesh Implementation:**
-* **Proper Decal Rendering:**
-* **Enhanced Procedural Generation:**
-* **Prefab Utilization:**
-* **More Comprehensive Architectural Planning:**
+* **Improved Custom Mesh Implementation:** As a future improvement to this artifact, I may revisit the candy cane mesh implementation to support non-uniform scaling without visual distortions. In doing so, I could explore alternative mesh construction techniques for reusable prefabricated components.
+* **Proper Decal Rendering:** The position-offset approach utilized for the music box decals could be revisited to utilize more appropriate rendering techniques. Specifically, I could explore proper utilization of Unity's DecalProjector component to improve visual accuracy and eliminate reliance on arbitrary positional offsets.
+* **Enhanced Procedural Generation:** The procedural generation algorithms could be refined to improve variations in object sizes, positions, and shapes, while maintaining realistic constraints and preventing invalid behavior. 
+* **Prefab Utilization:** Reusable prefabs could be implemented for complex scene objects to simplify object creation, improve consistency, and reduce scaling complexities.
+
 
 ## Playable Demo Build
 Demo the enhanced Unity scene and lava lamp simulation directly from your browser:
