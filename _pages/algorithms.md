@@ -23,11 +23,14 @@ The selection of this artifact was made based on its relevance to my career aspi
 Therefore, to demonstrate my skills in algorithms and data structures, my plan for this second enhancement was to transform this artifact into a dynamic scene through the implementation of a custom 3D real-time lava lamp wax sphere simulation algorithm. Specifically, this plan involved the implementation of a custom brute-force collision-detection and resolution algorithm enabling dynamic wax sphere movement and interaction. The goal for this enhancement was to demonstrate my ability to design and implement physics-based simulation systems using custom algorithmic solutions. 
 
 ### Artifact Improvements
+* **Improved Software Architecture and Organization:** I refactored the existing implementation to improve the separation of concerns (SOC), reduce redundancies, and improve maintainability. I also introduced helper classes, including WaxSphereGenerator, LavaLampData, and TaperedCylinderHelper, while removing all hardcoded placement values in favor of mathematically derived values, ensuring procedural object placement.
+* **Implemented Modular Simulation Structures:** I implemented a dedicated WaxSphereSimulation class, WaxSphere struct, and a shared collection of sphere instances to centralize simulation management. I also utilized read-only properties, reusable helper methods, and a dynamically sized list to improve organization, reduce memory overhead, and simplify sphere management.
+* **Implemented Physics-Based Simulation:** I integrated real-world mechanical physics, thermodynamics, and fluid dynamics concepts to simulate temperature-dependent density, buoyancy, gravity, acceleration, viscous drag, and velocity. Additionally, I implemented horizontal oscillations using sine waves and linear interpolation to improve the realism of the sphere movements.
+* **Developed Collision Detection and Resolution Algorithms:** I implemented an iterative brute-force collision detection and resolution algorithm supporting sphere-to-sphere and sphere-to-wall collisions, as well as sphere merging and separation/repositioning behavior. With this, I incorporated positional corrections, collision normal calculations, and velocity dampening to ensure smooth collision resolutions.
+* **Implemented Sphere Merging and Separation:** I developed algorithms to merge overlapping spheres by combining their physical properties, including their mass, volume, temperature, and scale values. With this, I introduced additional restrictions to regulate sphere merging, prevent excessive sphere growth, and keep the spheres within the lamp's boundaries.
+* **Improved Simulation Performance and Verified Algorithmic Complexity:** After implementing all enhancements and performing functional testing within Unity, I developed automated performance tests using Unity's Testing Framework to evaluate the simulation across varying sphere counts, both with and without merging enabled. 
 
-
-### Demonstrated Skills
-
-
+*<b>Simulation Performance With a Varying Number of Spheres</b>*
 
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | Number of Spheres | Merging Enabled | Total Pairwise Checks Possible | Average Time Per Step (ms) | Theoretical Asymptotic Growth Ratio | Theoretical Exact Operation Growth Ratio | Measured Growth Ratio |
@@ -45,6 +48,15 @@ Therefore, to demonstrate my skills in algorithms and data structures, my plan f
 | 60 | TRUE | 1770 | 0.169 | 4.000 | 4.069 | 3.818 |
 | 100 | TRUE | 4950 | 0.545 | 2.778 | 2.797 | 3.225 |
 | 200 | TRUE | 19900 | 2.420 | 4.000 | 4.020 | 4.438 |
+
+The empirical results of this analysis confirmed the expected quadratic (O(n<sup>2</sup>)) time complexity while demonstrating efficient execution within the intended 5-15 sphere range. As demonstrated in the above table, as the sphere counts approached the 60-200 range, due to a higher frequency of collisions, the measured growth ratio very closely followed the expected quadratic growth. For example, doubling the number of spheres from 100 to 200 resulted in measured ratios of 4.438 and 3.980, reflecting the performance with and without merging enabled, respectively. When compared to the theoretical asymptotic and exact operation growth ratios of 4.000 and 4.020, it is clear that these values closely align with the expected quadratic time complexity for the collision detection and resolution algorithm. 
+
+For the intended 5-15 sphere range, however, the simulation remained efficient. For example, the simulation averaged only 0.003-0.013ms per simulation step with merging enabled and 0.004-0.023ms without merging, demonstrating highly efficient execution times well below Unity's default FixedUpdate timestep of 20ms. In addition, using Unity's Profiler tool, I confirmed that the simulation produced no visible heap allocations during execution, further verifying the efficiency of this implementation. 
+
+Alternative approaches such as sweep and prune or spatial partitioning, while preferable for larger applications and simulations involving larger environments, would be counterproductive for this implementation. Introducing a spatial grid, hash set, or octree would introduce additional architectural complexity and potentially reduce the efficiency of the simulation by requiring per-frame bounding box updates and runtime heap allocations. Therefore, despite the performance gains for larger applications, the current brute-force collision detection approach remains the optimal implementation for a simulation of this caliber.
+
+### Demonstrated Skills
+
 
 
 ### Course Outcome Achievement
