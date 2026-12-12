@@ -42,7 +42,7 @@ The selection of this artifact was made based on its relevance to my career aspi
 
 Therefore, to demonstrate my skills in algorithms and data structures, my plan for this second enhancement was to transform this artifact into a dynamic scene through the implementation of a custom 3D real-time lava lamp wax sphere simulation algorithm. Specifically, this plan involved the implementation of a custom brute-force collision-detection and resolution algorithm enabling dynamic wax sphere movement and interaction. The goal for this enhancement was to demonstrate my ability to design and implement physics-based simulation systems using custom algorithmic solutions. 
 
-#### Collision Detection Algorithm Proposal Implementation
+<b>Collision Detection Algorithm Proposal Implementation</b> <br>
 
 ```
 HandleCollisions() {
