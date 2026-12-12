@@ -129,7 +129,7 @@ This artifact was initially chosen due to its alignment with my career aspiratio
         └── SimulationPerformanceTests.cs
 ```
 
-*Note: Auto-generated directories and third-party packages are omitted for clarity.\n
+*Note: Auto-generated directories and third-party packages are omitted for clarity.<br>
        Texture files with appended '1' are normal maps created from the base texture images.*
 
 ### Demonstrated Skills
