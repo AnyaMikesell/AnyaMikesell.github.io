@@ -2,18 +2,49 @@
 title: "Software Design and Engineering"
 layout: single
 permalink: /software-design/
+toc: true
+toc_sticky: true
+toc_label: "Contents"
 ---
 
 
 ## Original Artifact
-work in progress...
+[View the relevant original artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/original)
 
 ## Enhanced Artifact
-work in progress...
+[View my enhanced artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/enhanced)
 
 ## Narrative
 <!--FINISH this section-->
-work in progress...
+[View the full narrative here](https://github.com/AnyaMikesell/CS499/blob/cs330-3d-graphics-scene/narratives/Algorithms_Data_Structures_Narrative_AMikesell.pdf)
+
+### Artifact Description
+The original artifact utilized for this enhancement was the SceneManager.cpp file created within the CS-330: Computational Graphics and Visualization course. This file was originally completed in December 2025, with the purpose of preparing and rendering a static 3D recreation of a real-life 2D scene image using OpenGL. This single file included all of the necessary functionalities for creating OpenGL textures and materials, configuring lighting, and building and rendering scene objects. The original artifact also contained several hardcoded transformation values and resource definitions, redundant workflows, and repetitive processes, while lacking proper explanations for design decisions. In addition, this artifact contained several bugs, including the use of incorrect OpenGL functions, improper memory deallocation, redundant variable assignments, missing validation for return values and inputs, and missing handlers for invalid or unexpected conditions.
+
+### Artifact Justification
+This artifact was initially chosen due to its alignment with my career aspirations. I am interested in graphics development and technical art, and as such, this computational graphics and visualization project was a strong choice. However, it is uncommon in modern graphics development pipelines to rely on the low-level manual object creation and placement present within the original artifact, thus, I chose to enhance the artifact by migrating it to a modern graphics engine with a modern workflow. As mentioned above, the original artifact contained several weaknesses related to software engineering and design, particularly in terms of architecture and alignment with software design principles and industry standards. Thus, there were ample opportunities to improve this artifact and demonstrate my skills and abilities in software development. 
+
+### Artifact Improvements
+* 
+
+### Demonstrated Skills
+* 
+
+### Course Outcome Achievement
+
+
+
+### Enhancement Reflection
+#### What I learned
+* 
+
+#### Enhancement Challenges
+* 
+
+
+## Future Improvements
+* 
+
 
 ## Playable Demo Build
 Demo the enhanced Unity scene and lava lamp simulation directly from your browser:
