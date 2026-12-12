@@ -31,8 +31,8 @@ gallery:
 <b>Enhanced Artifact</b>
 <br>[View the enhanced artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/enhanced)
 
-<b>Enhancement Narrative<b> <br>
-[View the full enhancement narrative on GitHub](https://github.com/AnyaMikesell/CS499/blob/cs330-3d-graphics-scene/narratives/Software_Design_Engineering_Narrative_AMikesell.pdf)
+<b>Enhancement Narrative</b>
+<br>[View the full enhancement narrative on GitHub](https://github.com/AnyaMikesell/CS499/blob/cs330-3d-graphics-scene/narratives/Software_Design_Engineering_Narrative_AMikesell.pdf)
 
 ## Narrative and Enhancement Overview
 ### Artifact Description
