@@ -2,16 +2,71 @@
 title: "Algorithms and Data Structures"
 layout: single
 permalink: /algorithms/
+toc: true
+toc_label: "Contents"
 ---
 
 ## Original Artifact
-work in progress...
+[View the relevant original artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/original)
 
 ## Enhanced Artifact
-work in progress...
+[View my enhanced artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/enhanced)
 
-## Narrative
-work in progress...
+## Narrative and Enhancement Overview
+### Artifact Description
+The original artifact chosen for this enhancement is the SceneManager.cpp file created within the CS-330: Computational Graphics and Visualization course. This is the same artifact that was utilized for the software design and engineering enhancement. This artifact was originally created in December 2025 as part of a course project in which a real-life static scene was recreated using OpenGL 3D graphics development. This specific file contained the functionality necessary to prepare and render the scene, including loading and creating textures and materials, configuring lighting, and rendering scene objects. For the first enhancement, this scene was migrated to Unity using C# scripts. The second enhancement improved upon this Unity implementation through the addition of dynamic simulation behavior and additional user interaction capabilities.
+
+### Artifact Justification
+The selection of this artifact was made based on its relevance to my career aspirations involving technical art and graphics development. This artifact was previously migrated to a modern graphics engine during the first enhancement, which improved the program’s stability, modularity, scalability, and memory overhead. While this initial enhancement utilized procedural generation for the creation and placement of the wax spheres, the scene remained entirely static. 
+
+Therefore, to demonstrate my skills in algorithms and data structures, my plan for this second enhancement was to transform this artifact into a dynamic scene through the implementation of a custom 3D real-time lava lamp wax sphere simulation algorithm. Specifically, this plan involved the implementation of a custom brute-force collision-detection and resolution algorithm enabling dynamic wax sphere movement and interaction. The goal for this enhancement was to demonstrate my ability to design and implement physics-based simulation systems using custom algorithmic solutions. 
+
+### Artifact Improvements
+
+
+### Demonstrated Skills
+
+
+|  |  |  |  |  |  |  |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|  |  |  |  |  |  |  |
+| Number of Spheres | Merging Enabled | Total Pairwise Checks Possible | Average Time Per Step (ms) | Theoretical Asymptotic Growth Ratio | Theoretical Exact Operation Growth Ratio | Measured Growth Ratio |
+| 5 | FALSE | 10 | 0.004 | 1.000 | 1.000 | 1.000 |
+| 10 | FALSE | 45 | 0.011 | 4.000 | 4.500 | 2.862 |
+| 15 | FALSE | 105 | 0.023 | 2.250 | 2.333 | 2.078 |
+| 30 | FALSE | 435 | 0.075 | 4.000 | 4.143 | 3.219 |
+| 60 | FALSE | 1770 | 0.271 | 4.000 | 4.069 | 3.635 |
+| 100 | FALSE | 4950 | 0.721 | 2.778 | 2.797 | 2.658 |
+| 200 | FALSE | 19900 | 2.871 | 4.000 | 4.020 | 3.980 |
+| 5 | TRUE | 10 | 0.003 | 1.000 | 1.000 | 1.000 |
+| 10 | TRUE | 45 | 0.007 | 4.000 | 4.500 | 2.134 |
+| 15 | TRUE | 105 | 0.013 | 2.250 | 2.333 | 1.811 |
+| 30 | TRUE | 435 | 0.044 | 4.000 | 4.143 | 3.351 |
+| 60 | TRUE | 1770 | 0.169 | 4.000 | 4.069 | 3.818 |
+| 100 | TRUE | 4950 | 0.545 | 2.778 | 2.797 | 3.225 |
+| 200 | TRUE | 19900 | 2.420 | 4.000 | 4.020 | 4.438 |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+
+
+### Course Outcome Achievement
+The initial goal for this enhancement was to achieve course outcomes 2, 3, and 4. These outcomes involve the delivery of professional technical communication and the use of algorithmic principles and innovative skills, tools, and techniques in the design of computational solutions. Course outcome 2 was previously addressed through my oral code review, first enhancement narrative, and the use of thorough file header and C# documentation comments throughout enhancement one. This enhancement further achieves this outcome through the continued use of embedded C# documentation comments and thorough file header documentation.
+
+Similarly, course outcome number 3 was initially addressed through the implementation of procedural generation logic through mathematical, rule-based algorithms, as well as the implementation of a generic asset loading method using a loop-based algorithm. This second enhancement, however, further demonstrates my achievement of this outcome through the use of a physics-based fluid-like collision detection and resolution algorithm. In addition, the performance, efficiency, and time complexity evaluations and trade-off analyses above demonstrate my ability to manage the trade-offs involved in design choices, further illustrating my achievement of this outcome.
+
+Course outcome number 4 was similarly addressed through my use of innovative techniques, skills, and tools in the migration of the original artifact from OpenGL to Unity, which necessitated the use of modern graphics tools and pipelines. This second enhancement, however, further demonstrates my achievement of this outcome through the combination of concrete and abstract physics-based concepts and 3D collision detection logic. This combination of thermodynamics, fluid dynamics, mechanical physics, and abstract concepts demonstrates my ability to design computing solutions using innovative tools and techniques. This is further supported through my use of the automated Unity Testing Framework in evaluating the simulation performance and efficiency.
+
+In addition, both this enhancement and the first enhancement demonstrate my competency with course outcome number 5. During the completion of both enhancements, I maintained a security mindset, implementing defensive programming and memory optimization techniques. For example, my first enhancement implementation demonstrated encapsulation, privacy, and resource integrity through the use of limited variable scopes and access modifiers, shared object instances, Unity recommended error handling methods, and improved modularity. This enhancement further demonstrates these considerations through the continued use of such concepts, as well as the use of exception-safe library methods, class properties as opposed to member variables, and read-only type modifiers. 
+
+The use of limited variable scopes, access modifiers, and read-only type modifiers prevents unintentional alterations to application data and object states, ensuring application and resource integrity, stability, and reliability. Further, the use of shared class and object instances reduces memory overhead, runtime heap allocations, and data and state corruption concerns through global state synchronization and encapsulation. This further improves the application’s resource integrity, as well as scalability, maintainability, reusability, and testability. Furthermore, the use of proactive conditional checks and log-based error handling prevents escalating errors and exceptions, while abstracting implementation details and providing reliable audit logs for error resolution. Similarly, the use of exception-safe library methods mitigates runtime exception handling and stack unwinding concerns, improving application performance, reliability, and stability. Finally, the use of properties as opposed to member variables within the LavaLampData class provides improved access control, data validation, and data integrity capabilities by preventing unintentional alterations to shared simulation data.
+
+
+### Enhancement Reflection
+#### What I learned
+
+
+#### Enhancement Challenges
+
 
 ## Playable Demo Build
 Demo the enhanced Unity scene and lava lamp simulation directly from your browser:
