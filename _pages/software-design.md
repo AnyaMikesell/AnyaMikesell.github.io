@@ -6,18 +6,18 @@ toc: true
 toc_sticky: true
 toc_label: "Contents"
 gallery:
-    - url: /assets/images/orthographic_view.png
-        image_path: /assets/images/orthographic_view.png
-        alt: "Orthographic Camera View"
-    - url: /assets/images/perspective_view.png
-        image_path: /assets/images/perspective_view.png
-        alt: "Perspective Camera View"
-    - url: /assets/images/left_side_view.png
-        image_path: /assets/images/left_side_view.png
-        alt: "Left Side Scene View"
-    - url: /assets/images/right_side_view.png
-        image_path: /assets/images/right_side_view.png
-        alt: "Right Side Scene View"
+  - url: /assets/images/orthographic_view.png
+    image_path: /assets/images/orthographic_view.png
+    alt: "Orthographic Camera View"
+  - url: /assets/images/perspective_view.png
+    image_path: /assets/images/perspective_view.png
+    alt: "Perspective Camera View"
+  - url: /assets/images/left_side_view.png
+    image_path: /assets/images/left_side_view.png
+    alt: "Left Side Scene View"
+  - url: /assets/images/right_side_view.png
+    image_path: /assets/images/right_side_view.png
+    alt: "Right Side Scene View"
 ---
 
 
