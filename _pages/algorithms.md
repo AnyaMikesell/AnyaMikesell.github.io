@@ -53,7 +53,7 @@ Therefore, to demonstrate my skills in algorithms and data structures, my plan f
 **Formulas:**
 * **Total Pairwise Checks:** $`\frac{n(n - 1)}{2}`$
 * **Theoretical Asymptotic Growth Ratio:** $`\frac{n_2^2}{n_1^2}`$
-* **Theoretical Exact Operation Growth Ratio:** $`\frac{\frac{n_2(n_2 - 1)}{2}}{\frac{n_1(n_1 - 1)}{2}}`$
+* **Theoretical Exact Operation Growth Ratio:** $`\frac{(n_2(n_2 - 1))/2}{(n_1(n_1 - 1))/2}`$
 * **Measured Growth Ratio:** $`\frac{\text{time}(n_2)}{\text{time}(n_1)}`$
 
 The empirical results of this analysis confirmed the expected quadratic (O(n<sup>2</sup>)) time complexity while demonstrating efficient execution within the intended 5-15 sphere range. As demonstrated in the above table, as the sphere counts approached the 60-200 range, due to a higher frequency of collisions, the measured growth ratio very closely followed the expected quadratic growth. For example, doubling the number of spheres from 100 to 200 resulted in measured ratios of 4.438 and 3.980, reflecting the performance with and without merging enabled, respectively. When compared to the theoretical asymptotic and exact operation growth ratios of 4.000 and 4.020, it is clear that these values closely align with the expected quadratic time complexity for the collision detection and resolution algorithm. 
@@ -63,12 +63,12 @@ For the intended 5-15 sphere range, however, the simulation remained efficient. 
 Alternative approaches such as sweep and prune or spatial partitioning, while preferable for larger applications and simulations involving larger environments, would be counterproductive for this implementation. Introducing a spatial grid, hash set, or octree would introduce additional architectural complexity and potentially reduce the efficiency of the simulation by requiring per-frame bounding box updates and runtime heap allocations. Therefore, despite the performance gains for larger applications, the current brute-force collision detection approach remains the optimal implementation for a simulation of this caliber.
 
 ### Demonstrated Skills
-* Software Architecture and Object-Oriented Design
-* Data Structures and Algorithm Design
-* Physics-Based and Mathematical Programming
-* Algorithmic Problem-Solving and Optimization
-* Performance Analysis and Testing
-* Technical Research and Independent Development
+* **Software Architecture and Object-Oriented Design:** These improvements demonstrate my ability to evaluate existing software architecture and implement modular, reusable, and maintainable solutions through separation of concerns (SOC), encapsulation, and appropriate class and data structure designs. 
+* **Data Structures and Algorithm Design:** These improvements demonstrate my ability to evaluate computational requirements, memory overhead, and performance trade-offs when selecting appropriate data structures and implementing iterative algorithms. 
+* **Physics-Based and Mathematical Programming:** These improvements demonstrate my ability to research, understand, and apply mathematical principles, physics, thermodynamics, and fluid dynamics to develop realistic computational solutions.
+* **Algorithmic Problem-Solving and Optimization:** These improvements demonstrate my ability to design and implement collision detection, collision resolution, merging, and separation algorithms while considering computational efficiency and memory constraints.
+* **Performance Analysis and Testing:** These improvements demonstrate my ability to develop automated performance tests, analyze empirical data, compare measured performance against theoretical time-complexity predictions, and use profiling tools to evaluate memory overhead and execution efficiency.
+* **Technical Research and Independent Development:** These improvements demonstrate my ability to research unfamiliar technical concepts, evaluate alternative implementation approaches, and independently develop solutions that balance theoretical correctness, practical performance, and visual quality.
 
 
 ### Course Outcome Achievement
