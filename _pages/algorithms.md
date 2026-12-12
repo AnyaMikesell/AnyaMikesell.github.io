@@ -33,7 +33,7 @@ Therefore, to demonstrate my skills in algorithms and data structures, my plan f
 *<b>Simulation Performance With a Varying Number of Spheres</b>*
 
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Number of Spheres<br>$(n)$ | Merging Enabled | Total Pairwise Checks Possible<br>$\frac{n(n - 1)}{2}$ | Average Time Per Step (ms)<br>$\text{time}(n)$ | Theoretical Asymptotic Growth Ratio<br>$\frac{n_2^2}{n_1^2}$ | Theoretical Exact Operation Growth Ratio<br>$\frac{n_2(n_2 - 1)}{n_1(n_1 - 1)}$ | Measured Growth Ratio<br>$\frac{\text{time}(n_2)}{\text{time}(n_1)}$ |
+| Number of Spheres<br>$`(n)`$ | Merging Enabled | Total Pairwise Checks Possible<br>$`\frac{n(n - 1)}{2}`$ | Average Time Per Step (ms)<br>$`\text{time}(n)`$ | Theoretical Asymptotic Growth Ratio<br>$`\frac{n_2^2}{n_1^2}`$ | Theoretical Exact Operation Growth Ratio<br>$`\frac{n_2(n_2 - 1)}{n_1(n_1 - 1)}`$ | Measured Growth Ratio<br>$`\frac{\text{time}(n_2)}{\text{time}(n_1)}`$ |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | 5 | FALSE | 10 | 0.004 | 1.000 | 1.000 | 1.000 |
 | 10 | FALSE | 45 | 0.011 | 4.000 | 4.500 | 2.862 |
