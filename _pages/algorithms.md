@@ -113,8 +113,6 @@ Alternative approaches such as sweep and prune or spatial partitioning, while pr
 * **Performance Analysis and Testing:** These improvements demonstrate my ability to develop automated performance tests, analyze empirical data, compare measured performance against theoretical time-complexity predictions, and use profiling tools to evaluate memory overhead and execution efficiency.
 * **Technical Research and Independent Development:** These improvements demonstrate my ability to research unfamiliar technical concepts, evaluate alternative implementation approaches, and independently develop computational solutions that balance theoretical accuracy, realistic performance, and visual quality.
 
-![Centered image](/assets/images/orthographic_view.png){: .align-center}
-
 ### Course Outcome Achievement
 The initial goal for this enhancement was to achieve course outcomes 2, 3, and 4. These outcomes involve the delivery of professional technical communication and the use of algorithmic principles and innovative skills, tools, and techniques in the design of computational solutions. Course outcome 2 was previously addressed through my oral code review, first enhancement narrative, and the use of thorough file header and C# documentation comments throughout enhancement one. This enhancement further achieves this outcome through the continued use of embedded C# documentation comments and thorough file header documentation.
 
@@ -189,8 +187,8 @@ This build allows users to interact with the enhanced Unity scene and lava lamp 
 * User-controlled merge behavior
 * User-controlled simulation reset behavior
 
+## Scene Views
 <!-- 2x2 Grid of scene screenshot images -->
-
 <b>Final Unity Scene</b>
 <br>*Orthographic, perspective, left, and right scene views*
 
