@@ -35,7 +35,7 @@ The purpose of this migration was to semi-modernize the original tightly coupled
 * **Implemented Thread-Safe Database Query Methods:** Through the use of a shared, asynchronous ExecutorService background thread, observer-based LiveData updates, and Future objects, thread-safety considerations were maintained. This asynchronous background thread is required to prevent database queries from blocking the UI thread. In addition, the use of LiveData significantly reduces activity complexity while improving the UX by enabling automatic data updates. While not asynchronous, Future objects were utilized to return custom AuthResponse and DatabaseResponse messages communicating the outcome of sensitive, security-related database queries.
 * **Improved Authentication and Authorization Mechanisms:** The original artifact implemented password hashing via BCrypt, as well as Role-Based-Access-Control (RBAC), invalid login handling, and status-based authentication measures. This enhancement significantly improved upon these implementations through the integration of maximum login attempt caps, progressive account lockouts upon repeated authentication failures, improved session persistence via SharedPreferences, and a custom AuthResult class that enables the validation of authentication-specific database queries.
 * **Removed Hardcoded Credentials and Environment Variables:** The original artifact contained hardcoded testing credentials within AuthManager and the CreateAccountActivity files, presenting significant security, authentication, and authorization concerns. This enhancement, however, resolved these concerns through a new CreateInitialAdminAccount activity that executes solely upon the first application launch, requiring the user to create an initial administrative account to instantiate the database and application before additional user accounts may be added. This approach removed the necessity for credential injection entirely, while providing an intuitive business process through which individuals and organizations can instantiate their inventory application.
-* **Additional Security Improvements:** Several additional security improvements were made, including more comprehensive regular expression-based input validation, multi-layered authorization and permission verifications, and improved validation checks, exception handling, logging, and password complexity requirements. 
+* **Additional Security Improvements:** Several additional security improvements were made, including more comprehensive regular expression-based input validation, parameterized SQL queries, multi-layered authorization and permission verifications, and improved validation checks, exception handling, logging, and password complexity requirements. 
 * **Comprehensive Automated Testing:** To verify that the database migration persisted the existing data, as well as to verify that the migration was designed correctly, and the DAO queries operated accurately post-migration, automated comprehensive testing was performed using JUnit. Similarly, comprehensive JUnit testing was performed for the authentication, authorization, and input validation measures. These tests were carefully designed to test valid, invalid, and edge-case situations, ensuring comprehensive coverage of the application's functionality.
 * **Completed Features Which Were Initially Incomplete:** While the AuditLogsActivity was never fully completed with the initial artifact, it is an essential aspect of the Admin workflow. As such, one improvement I made during this enhancement was to complete this activity, enabling administrative users to view all recent inventory actions, supporting organizational decision-making and audit trailing. 
 * **Detailed Documentation of Migration:** Throughout this enhancement process, I documented both the original and the enhanced artifacts' architectures, designs, and dependencies. While the completed diagrams were primarily utilized to support the migration process, they also document the alterations made and provide clear, visual proof of the architectural improvements implemented. 
@@ -43,8 +43,7 @@ The purpose of this migration was to semi-modernize the original tightly coupled
 **Original Artifact Architecture**
 <br>![Original Artifact's Database Entity-Relationship Diagram](/assets/images/AMikesell_CS360_InventoryOriginal_ERD.png)
 
-*Due to the complex and coupled architecture depicted within the original artifact's dependency diagram, it is linked below for easier viewing*
-<br>[View the original artifact's dependency diagram here](https://github.com/AnyaMikesell/CS499/blob/room-migration/enhancements/AMikesell_CS360_InventoryOriginal_DependencyDiagram.png)
+<br>![Original Artifact's Dependency Diagram](/assets/images/AMikesell_CS360_InventoryOriginal_DependencyDiagram.png)
 
 **Improved Artifact Architecture**
 <br>![Enhanced Artifact's Room Database Entity-Relationship Diagram](/assets/images/AMikesell_CS360_InventoryRoomSchema_ERD.png)
@@ -54,7 +53,15 @@ The purpose of this migration was to semi-modernize the original tightly coupled
 
 
 ### Demonstrated Skills
-* **:** 
+* **Relational Database Design:**
+* **Implementing Industry Standard Software Architectures:**
+* **Secure Application Development:**
+* **Asynchronous Programming and Thread Management:**
+* **Automated Testing Frameworks:**
+* **Database Query Optimizations:**
+* **Debugging and Refactoring:**
+* **Technical Documentation and Professional Communication:**
+* **Dependency Management and Software Compatibility Analysis:**
 
 ### Course Outcome Achievement
 As anticipated, all five course outcomes have been achieved through the completion of this enhancement. Course outcome number one involves developing collaborative environments that support organizational decision making for diverse audiences. This outcome has been achieved through the persistence of role-specific warehouse management functionalities as well as the thorough documentation completed throughout this enhancement. For example, users with administrative roles maintain the ability to view audit logs, manage user accounts, create new employee accounts, and manage inventory items. Similarly, specialists and managers are able to create, update, and delete inventory items, while associates are only able to view the inventory items and make minor updates to item details. Thus, the application and database queries support the needs and workflows of the identified employee roles. The pre-migration and post-migration entity-relationship and architectural diagrams provide visual documentation of the original and enhanced database implementations. These diagrams illustrate the inter-dependencies and flaws present within the original implementation along with the optimizations and abstractions created through the completed enhancement. Together, these diagrams support my software development and architectural design decisions, creating a collaborative environment in which stakeholders can better understand and follow the enhancement process, design decisions, and artifact improvements implemented. 
