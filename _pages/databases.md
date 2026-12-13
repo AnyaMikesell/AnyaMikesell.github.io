@@ -40,13 +40,18 @@ The purpose of this migration was to semi-modernize the original tightly coupled
 * **Completed Features Which Were Initially Incomplete:** While the AuditLogsActivity was never fully completed with the initial artifact, it is an essential aspect of the Admin workflow. As such, one improvement I made during this enhancement was to complete this activity, enabling administrative users to view all recent inventory actions, supporting organizational decision-making and audit trailing. 
 * **Detailed Documentation of Migration:** Throughout this enhancement process, I documented both the original and the enhanced artifacts' architectures, designs, and dependencies. While the completed diagrams were primarily utilized to support the migration process, they also document the alterations made and provide clear, visual proof of the architectural improvements implemented. 
 
+**Original Artifact Architecture**
+<br>![Original Artifact's Database Entity-Relationship Diagram](/assets/images/AMikesell_CS360_InventoryOriginal_ERD.png)
+
+*Due to the complex and coupled architecture depicted within the original artifact's dependency diagram, it is linked below for easier viewing*
+<br>[View the original artifact's dependency diagram here](https://github.com/AnyaMikesell/CS499/blob/room-migration/enhancements/AMikesell_CS360_InventoryOriginal_DependencyDiagram.png)
+
 **Improved Artifact Architecture**
+<br>![Enhanced Artifact's Room Database Entity-Relationship Diagram](/assets/images/AMikesell_CS360_InventoryRoomSchema_ERD.png)
 
-```
+**Final Room Database Architecture**
+<br>![Original Artifact's Database Entity-Relationship Diagram](/assets/images/AMikesell_CS360_EnhancedRoomDbArchitecture.png)
 
-```
-
-*Note: Auto-generated directories and third-party packages are omitted for clarity.*
 
 ### Demonstrated Skills
 * **:** 
