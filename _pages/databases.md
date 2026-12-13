@@ -25,7 +25,6 @@ This artifact, while not directly aligned with my career aspirations, provided a
 
 The purpose of this migration was to semi-modernize the original tightly coupled, raw SQLite database implementation through Android’s Room persistence library, providing an abstraction layer over the SQLite database. In doing so, I followed modern Android development guidelines, implementing a scalable MVVM (Model-View-ViewModel) architecture. This migration reduced the presence of raw SQL queries, de-coupled UI activities from the database, and improved database abstraction, separation of concerns, and application security. 
 
-
 ### Artifact Improvements
 * **:**
 
