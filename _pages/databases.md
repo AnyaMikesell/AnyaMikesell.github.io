@@ -76,16 +76,16 @@ The final course outcome involves maintaining a security mindset that anticipate
  
 ### Enhancement Reflection
 #### What I learned
-* **Android Room Architecture and Implementation:**
-* **Value of Modular Architectural Designs:**
-* **Dependency Injection:**
-* **Thread Safety and Asynchronous Programming:**
-* **Relational Database Design:**
-* **Defense-in-Depth:**
-* **Appropriate Testing of Asynchronous Methods:**
-* **Data Integrity Verification:**
-* **Dependency Evaluations:**
-* **Balancing Modernization and Compatibility:**
+* **Android Room Architecture and Implementation:** Through this enhancement, I gained experience with implementing Android's Room Persistence Library. From this process, I learned how entities, DAOs, TypeConverters, and migration paths interact to provide structured database abstraction and persistence management.
+* **Value of Modular Architectural Designs:** This enhancement underscored the value of modular architectural designs, particularly in relation to maintainability and debugging. Specifically, the implementation of the MVVM and repository architectural patterns demonstrated this importance in improving application modularity, separation of concerns, single responsibilities, scalability, and maintainability.
+* **Dependency Injection:** Through this enhancement, I learned how centralized resource management reduces coupling and unnecessary resource instantiations, thereby reducing memory overhead. I also learned the value of utilizing dependency injection when working with multi-threaded environments in which data synchronization is extremely important.
+* **Thread Safety and Asynchronous Programming:** In working with Room, I learned how ExecutorService, LiveData, SwitchMaps, and Future objects support responsive, thread-safe application execution and improved UX. 
+* **Relational Database Design:** From this migration, I learned how entities, foreign keys, aggregation queries, and data models work together to define relationships between database tables as well as how they support business requirements. 
+* **Defense-in-Depth:** Throughout this enhancement, I maintained a security mindset and gained a deeper understanding of how layered input validation, authentication, and authorization mechanisms improve application security.
+* **Automated Testing of Asynchronous Methods:** Through the use of automated testing frameworks with this Room database, I learned how to deterministically test asynchronous methods while avoiding race conditions, as well as how to properly verify boundary conditions, invalid inputs, and data integrity throughout the entire application.
+* **Migration and Data Integrity Verification:** Through the migration and testing processes, I gained a better understanding of how to design and implement more comprehensive testing strategies to ensure schema consistency, data persistence, and proper functionality.
+* **Dependency Evaluations:** From this enhancement, I gained a better understanding of how to evaluate outdated application dependencies and properly balance modernization, security, and compatibility efforts.
+* **Automated Diagram Development:** I learned how to automate the creation of architectural diagrams via the terminal within Android Studio, which improved my understanding of architectural dependency evaluations, while demonstrating the value of automated development processes such as this.
 
 #### Enhancement Challenges
 * **Tight Coupling of Original Artifact:**
@@ -97,5 +97,8 @@ The final course outcome involves maintaining a security mindset that anticipate
 * **Preservation of Existing Functionality:** 
 
 ## Future Improvements
-* **:** 
-
+* **Gradual Migration from Java to Kotlin:**
+* **Upgrade Android Room and Dependencies:**
+* **Migration to Jetpack Compose:**
+* **Cloud Integration:**
+* **UI Improvements:** Audit Log functionality, light up notification buttons
