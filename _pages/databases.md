@@ -76,10 +76,25 @@ The final course outcome involves maintaining a security mindset that anticipate
  
 ### Enhancement Reflection
 #### What I learned
-* **:** 
+* **Android Room Architecture and Implementation:**
+* **Value of Modular Architectural Designs:**
+* **Dependency Injection:**
+* **Thread Safety and Asynchronous Programming:**
+* **Relational Database Design:**
+* **Defense-in-Depth:**
+* **Appropriate Testing of Asynchronous Methods:**
+* **Data Integrity Verification:**
+* **Dependency Evaluations:**
+* **Balancing Modernization and Compatibility:**
 
 #### Enhancement Challenges
-* **:**  
+* **Tight Coupling of Original Artifact:**
+* **Android Room's Kotlin-Focused Documentation:**
+* **Dependencies and Modernization:**
+* **Database Restructuring and Architectural Considerations:**
+* **Database Migration Challenges:**
+* **Asynchronous Authentication Methods:**
+* **Preservation of Existing Functionality:** 
 
 ## Future Improvements
 * **:** 
