@@ -40,17 +40,19 @@ The purpose of this migration was to semi-modernize the original tightly coupled
 * **Completed Features Which Were Initially Incomplete:** While the AuditLogsActivity was never fully completed with the initial artifact, it is an essential aspect of the Admin workflow. As such, one improvement I made during this enhancement was to complete this activity, enabling administrative users to view all recent inventory actions, supporting organizational decision-making and audit trailing. 
 * **Detailed Documentation of Migration:** Throughout this enhancement process, I documented both the original and the enhanced artifacts' architectures, designs, and dependencies. While the completed diagrams were primarily utilized to support the migration process, they also document the alterations made and provide clear, visual proof of the architectural improvements implemented. 
 
-**Original Artifact Architecture**
-<br>![Original Artifact's Database Entity-Relationship Diagram](/assets/images/AMikesell_CS360_InventoryOriginal_ERD.png)
+#### Original Artifact Architecture
+**Original Artifact Entity-Relationship Diagram**
+<br>![Original Artifact's Database Entity-Relationship Diagram](/assets/images/AMikesell_CS360_InventoryOriginal_ERD.png){: .align-center}
 
-<br>[![Original Artifact's Dependency Diagram](/assets/images/AMikesell_CS360_InventoryOriginal_DependencyDiagram.png)](https://github.com/AnyaMikesell/AnyaMikesell.github.io/blob/main/assets/images/AMikesell_CS360_InventoryOriginal_DependencyDiagram.png)
+**Original Artifact Dependency Diagram**
+<br>[![Original Artifact's Dependency Diagram](/assets/images/AMikesell_CS360_InventoryOriginal_DependencyDiagram.png)](https://github.com/AnyaMikesell/AnyaMikesell.github.io/blob/main/assets/images/AMikesell_CS360_InventoryOriginal_DependencyDiagram.png){: .align-center}
 
-**Improved Artifact Architecture**
-<br>![Enhanced Artifact's Room Database Entity-Relationship Diagram](/assets/images/AMikesell_CS360_InventoryRoomSchema_ERD.png)
+#### Enhanced Artifact Architecture
+**Room Database Entity-Relationship Diagram**
+<br>![Enhanced Artifact's Room Database Entity-Relationship Diagram](/assets/images/AMikesell_CS360_InventoryRoomSchema_ERD.png){: .align-center}
 
-**Final Room Database Architecture**
-<br>[![Original Artifact's Database Entity-Relationship Diagram](/assets/images/AMikesell_CS360_EnhancedRoomDbArchitecture.png)](https://github.com/AnyaMikesell/AnyaMikesell.github.io/blob/main/assets/images/AMikesell_CS360_EnhancedRoomDbArchitecture.png)
-
+**Room Database Architectural Diagram**
+<br>[![Enhanced Artifact's Database Architecture Diagram](/assets/images/AMikesell_CS360_EnhancedRoomDbArchitecture.png)](https://github.com/AnyaMikesell/AnyaMikesell.github.io/blob/main/assets/images/AMikesell_CS360_EnhancedRoomDbArchitecture.png){: .align-center}
 
 ### Demonstrated Skills
 * **Relational Database Design:** This enhancement demonstrates my ability to design and develop relational databases, model database architectures and schemas, optimize database schemas, and ensure data persistence.
@@ -88,17 +90,20 @@ The final course outcome involves maintaining a security mindset that anticipate
 * **Automated Diagram Development:** I learned how to automate the creation of architectural diagrams via the terminal within Android Studio, which improved my understanding of architectural dependency evaluations, while demonstrating the value of automated development processes such as this.
 
 #### Enhancement Challenges
-* **Tight Coupling of Original Artifact:**
-* **Android Room's Kotlin-Focused Documentation:**
-* **Dependencies and Modernization:**
-* **Database Restructuring and Architectural Considerations:**
-* **Database Migration Challenges:**
-* **Asynchronous Authentication Methods:**
-* **Preservation of Existing Functionality:** 
+**Original Artifact Dependency Diagram**
+<br>[![Original Artifact's Dependency Diagram](/assets/images/AMikesell_CS360_InventoryOriginal_DependencyDiagram.png)](https://github.com/AnyaMikesell/AnyaMikesell.github.io/blob/main/assets/images/AMikesell_CS360_InventoryOriginal_DependencyDiagram.png){: .align-center}
+
+* **Tight Coupling of Original Artifact:** The tight coupling of the original database posed significant challenges due to the monolithic architecture. This resulted in the database logic, application logic, and business logic becoming so tightly integrated that it was difficult to separate them as it required substantial restructuring. This reinforced the importance of modular architectural designs, separation of concerns, and the single responsibility principle.
+* **Android Room's Kotlin-Focused Documentation:** The limited availability of Java-based documentation for Android Room posed significant challenges as I had not previously worked with this library, or with Kotlin. The lack of appropriate documentation, however, improved my skills as a software engineer as I had to translate Kotlin-based guidelines into Java implementations. 
+* **Dependencies and Modernization:** Migrating this database from SQLite to Android Room while maintaining compatibility with the existing application logic required utilizing older Room dependencies, introducing future maintenance and modernization concerns.
+* **Database Restructuring and Architectural Considerations:** Introducing the product_batches table required additional foreign key constraints, complex aggregation queries, and migration considerations as I had to evaluate the existing architecture to determine the most appropriate Room schema based on business logic and expected user workflows. In addition, while the implemented architectural patterns follow industry guidelines and offer significant architectural improvements, these implementations added a significant amount of time to the overall migration process.
+* **Database Migration Challenges:** The initial testing rounds indicated several inconsistencies and bugs within my migration path and entity definitions, particularly that of type mismatches, entity definition inconsistencies, and SQL query errors. As such, this necessitated iterative debugging and validation.
+* **Asynchronous Authentication Methods:** Testing the authentication methods introduced potential race conditions as the underlying repository methods rely on ExecutorService and Future objects. As a result, I had to implement a synchronous execution mechanism to support comprehensive deterministic testing of the AuthManager class.
+* **Preservation of Existing Functionality:** To verify that the migration preserved the existing data and functionality, extensive functional and automated testing was necessary to ensure that the architectural alterations did not introduce any errors, bugs, or unexpected behavior.
 
 ## Future Improvements
-* **Gradual Migration from Java to Kotlin:**
-* **Upgrade Android Room and Dependencies:**
-* **Migration to Jetpack Compose:**
-* **Cloud Integration:**
+* **Gradual Migration from Java to Kotlin:** 
+* **Upgrade Android Room and Dependencies:** 
+* **Migration to Jetpack Compose:** 
+* **Cloud Integration:** 
 * **UI Improvements:** Audit Log functionality, light up notification buttons
