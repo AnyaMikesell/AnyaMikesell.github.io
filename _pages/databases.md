@@ -15,6 +15,11 @@ toc_label: "Contents"
 <b>Enhanced Artifact</b>
 <br>[View the enhanced artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/room-migration)
 
+<b>Enhancement Android Application (Debug APK)</b>
+<br>*Note: Debug APK; requires an Android device or emulator*
+<br>*In Android Studio: Start emulator, then drag and drop downloaded APK onto emulator!*
+<br>[Download the debug build of the enhanced application here](https://github.com/AnyaMikesell/CS499/releases/tag/v1.0.0-capstone)
+
 <b>Enhancement Narrative</b>
 <br>[View the full enhancement narrative on GitHub](https://github.com/AnyaMikesell/CS499/blob/room-migration/enhancements/Databases_Narrative_AMikesell.pdf)
 
