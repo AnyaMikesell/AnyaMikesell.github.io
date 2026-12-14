@@ -24,6 +24,12 @@ gallery:
     title: "Right Side Scene View"
 ---
 
+## Scene Views
+<!-- 2x2 Grid of scene screenshot images -->
+<b>Final Unity Scene</b>
+*Orthographic, perspective, left, and right scene views*
+
+{% include gallery layout="half" %}
 
 <b>Original Artifact</b>
 <br>[View the original artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs330-3d-graphics-scene/original)
@@ -219,10 +225,3 @@ This build allows users to interact with the enhanced Unity scene and lava lamp 
 * Interactive camera controlls
 * User-controlled merge behavior
 * User-controlled simulation reset behavior
-
-## Scene Views
-<!-- 2x2 Grid of scene screenshot images -->
-<b>Final Unity Scene</b>
-*Orthographic, perspective, left, and right scene views*
-
-{% include gallery layout="half" %}
