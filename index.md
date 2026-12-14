@@ -17,7 +17,7 @@ Uses right-sided table of contents; based on headers below.
 -->
 # Professional Self-Assessment
 
-[View my full professional self-assessment here](https://github.com/AnyaMikesell/CS499/blob/main/AMikesell_CS499_ProfessionalSelfAssessment.docx)
+[View my full professional self-assessment here](https://github.com/AnyaMikesell/CS499/blob/main/AMikesell_CS499_ProfessionalSelfAssessmentPDF.pdf)
 
 ## Skill Development
 
