@@ -17,7 +17,7 @@ toc_label: "Contents"
 
 <b>Final Enhancement: Android Application (Debug APK)</b>
 <br>*Note: Debug APK; requires an Android device or emulator*
-<br>*In Android Studio: Start emulator, then drag and drop downloaded APK onto emulator!*
+<br>*In Android Studio: Start emulator, then drag and drop downloaded APK onto emulator*
 <br>[Download the debug build of the enhanced application here](https://github.com/AnyaMikesell/CS499/releases/tag/v1.0.0-capstone)
 
 <b>Enhancement Narrative</b>
