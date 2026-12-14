@@ -7,6 +7,8 @@ toc_sticky: true
 toc_label: "Contents"
 ---
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/4tOz7NYgNq0?si=LzL7KqZTFbpCQQfM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 <b>Original Artifact</b>
 <br>[View the original artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs360-inventory-app/original)
 
