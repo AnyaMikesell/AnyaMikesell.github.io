@@ -17,6 +17,8 @@ Uses right-sided table of contents; based on headers below.
 -->
 # Professional Self-Assessment
 
+[View my full professional self-assessment here](https://github.com/AnyaMikesell/CS499/blob/main/AMikesell_CS499_ProfessionalSelfAssessment.docx)
+
 ## Skill Development
 
 Throughout this computer science program, I have developed a diverse set of skills through the completion of coursework, collaborative assignments, and independent development. The experiences from this program have directly shaped my career interests, improved my software engineering abilities, and prepared me to enter the workforce. This program is responsible for many of the technical skills I have developed. While my curiosity and ambition were significant factors in the development of my skills, the structured learning provided by this program established the foundation upon which I advanced my skills through independent explorations of unfamiliar technologies, modern development practices, and professional interests. 
