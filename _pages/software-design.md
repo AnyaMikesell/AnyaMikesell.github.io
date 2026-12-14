@@ -27,7 +27,7 @@ gallery:
 ## Scene Views
 <!-- 2x2 Grid of scene screenshot images -->
 <b>Final Unity Scene</b>
-*Orthographic, perspective, left, and right scene views*
+<br>*Orthographic, perspective, left, and right scene views*
 
 {% include gallery layout="half" %}
 
