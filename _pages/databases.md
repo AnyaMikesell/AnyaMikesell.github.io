@@ -9,8 +9,10 @@ toc_label: "Contents"
 
 <b>Original Artifact</b>
 <br>[View the original artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/cs360-inventory-app/original)
+
 <b>Enhanced Artifact</b>
 <br>[View the enhanced artifact files on GitHub](https://github.com/AnyaMikesell/CS499/tree/room-migration)
+
 <b>Enhancement Narrative</b>
 <br>[View the full enhancement narrative on GitHub](https://github.com/AnyaMikesell/CS499/blob/room-migration/enhancements/Databases_Narrative_AMikesell.pdf)
 
