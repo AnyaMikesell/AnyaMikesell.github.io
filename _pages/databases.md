@@ -41,18 +41,20 @@ The purpose of this migration was to semi-modernize the original tightly coupled
 * **Detailed Documentation of Migration:** Throughout this enhancement process, I documented both the original and the enhanced artifacts' architectures, designs, and dependencies. While the completed diagrams were primarily utilized to support the migration process, they also document the alterations made and provide clear, visual proof of the architectural improvements implemented. 
 
 #### Original Artifact Architecture
-**Original Artifact Entity-Relationship Diagram**
+**MySQLOpenHelper Entity-Relationship Diagram**
 <br>![Original Artifact's Database Entity-Relationship Diagram](/assets/images/AMikesell_CS360_InventoryOriginal_ERD.png){: .align-center}
 
-**Original Artifact Dependency Diagram**
+**MySQLOpenHelper Dependency Diagram**
 <br>[![Original Artifact's Dependency Diagram](/assets/images/AMikesell_CS360_InventoryOriginal_DependencyDiagram.png)](https://github.com/AnyaMikesell/AnyaMikesell.github.io/blob/main/assets/images/AMikesell_CS360_InventoryOriginal_DependencyDiagram.png){: .align-center}
+<br>[View the Full Diagram here](https://github.com/AnyaMikesell/CS499/blob/room-migration/dependency_map.mmd)
 
 #### Enhanced Artifact Architecture
 **Room Database Entity-Relationship Diagram**
 <br>![Enhanced Artifact's Room Database Entity-Relationship Diagram](/assets/images/AMikesell_CS360_InventoryRoomSchema_ERD.png){: .align-center}
 
 **Room Database Architectural Diagram**
-<br>[![Enhanced Artifact's Database Architecture Diagram](/assets/images/AMikesell_CS360_EnhancedRoomDbArchitecture.png)](https://github.com/AnyaMikesell/AnyaMikesell.github.io/blob/main/assets/images/AMikesell_CS360_EnhancedRoomDbArchitecture.png){: .align-center}
+<br>![Enhanced Artifact's Database Architecture Diagram](/assets/images/AMikesell_CS360_EnhancedRoomDbArchitecture.png){: .align-center}
+<br>[View the Full Diagram Here](https://github.com/AnyaMikesell/CS499/blob/room-migration/room_architecture.mmd)
 
 ### Demonstrated Skills
 * **Relational Database Design:** This enhancement demonstrates my ability to design and develop relational databases, model database architectures and schemas, optimize database schemas, and ensure data persistence.
@@ -78,9 +80,7 @@ The final course outcome involves maintaining a security mindset that anticipate
 
 <b>Test Results</b>
 <br>[View the Security Test Results Here](https://github.com/AnyaMikesell/CS499/blob/room-migration/enhancements/SecurityTestResults.html)
-
 <br>[View the Input Validation Test Results Here](https://github.com/AnyaMikesell/CS499/blob/room-migration/enhancements/InputValidationTestResults.html)
-
 <br>[View the Database and Migration Test Results Here](https://github.com/AnyaMikesell/CS499/blob/room-migration/enhancements/DatabaseTestResults.html)
  
 ### Enhancement Reflection
