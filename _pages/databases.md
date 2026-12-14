@@ -102,8 +102,8 @@ The final course outcome involves maintaining a security mindset that anticipate
 * **Preservation of Existing Functionality:** To verify that the migration preserved the existing data and functionality, extensive functional and automated testing was necessary to ensure that the architectural alterations did not introduce any errors, bugs, or unexpected behavior.
 
 ## Future Improvements
-* **Gradual Migration from Java to Kotlin:** 
-* **Upgrade Android Room and Dependencies:** 
-* **Migration to Jetpack Compose:** 
-* **Cloud Integration:** 
-* **UI Improvements:** Audit Log functionality, light up notification buttons
+* **Upgrade Android Room and Dependencies:** To ensure the application remains viable and compatible with evolving technologies and Google Play requirements, the Room library and its dependencies should be upgraded to a stable and compatible version. Maintaining compatibility with modern technologies would improve the application's maintainability, security, and reliability through continued support, security patches, and bug fixes.
+* **Gradual Migration from Java to Kotlin:** In addition to this, to improve compatibility with modern Android development practices as they move further towards a Kotlin-focused environment, Kotlin-based implementations and functionalities should be considered.
+* **Migration to Jetpack Compose:** In addition to considering the migration from Java to Kotlin, another potential future improvement involves migrating the existing XML layouts and activity-based UIs to a more modern approach through Jetpack Compose. This would improve the maintainability and reusability of UI components.
+* **Cloud Integration:** Another significant improvement that should be considered is that of cloud integration. The current application relies solely on a local database, which is not realistically feasible for a multi-user inventory management application as this prevents data synchronization across users. Therefore, a significant improvement would be to integrate cloud storage and an API to facilitate caching cloud data locally using SQLite and Android Room.
+* **UI Improvements:** Finally, while the current UI is functional, it could be improved to support more intuitive interactions. For example, the notification button has no visible indication that a notification has been received. Such improvements would lead to improved UX and more intuitive interactions.
