@@ -192,6 +192,7 @@ The goal for this enhancement was to achieve course outcomes 2, 3, and 4, involv
 
 ## Playable Demo Build
 Demo the enhanced Unity scene and lava lamp simulation directly from your browser:
+
 <!-- Open demo build in new tab/window -->
 *Please note that this demo is intended for use on computers and is not fully compatible with mobile devices*
 
