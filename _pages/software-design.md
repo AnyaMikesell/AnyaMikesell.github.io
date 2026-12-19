@@ -194,12 +194,14 @@ The goal for this enhancement was to achieve course outcomes 2, 3, and 4, involv
 Demo the enhanced Unity scene and lava lamp simulation directly from your browser:
 
 <!-- Open demo build in new tab/window -->
+*Please note that this demo is intended for use on computers and is not fully compatible with mobile devices*
 [Launch Simulation](/demo/){: .btn .btn--primary target="_blank"}
 
 This build allows users to interact with the enhanced Unity scene and lava lamp simulation.
 
 ### Demo Controls
 **For basic camera movement, the right mouse button must be clicked and held down.**
+*Note: These controls require the connection of a keyboard and mouse*
 
 | Action | Input |
 | :--- | :--- |
